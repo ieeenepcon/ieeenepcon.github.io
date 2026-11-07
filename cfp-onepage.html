@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Call for Papers (1 page) — 2026 IEEE NEPCON</title>
+<!--
+  ONE-PAGE A4 CALL FOR PAPERS — every essential on a single sheet.
+  Data sourced from ieeenepcon.github.io / sites.google.com/view/2026-ieee-nepcon.
+  Export: Ctrl/Cmd+P → Save as PDF → A4, margins None. Or headless chrome --print-to-pdf.
+-->
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap');
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  :root{ --ieee:#00629B; --ieee-dark:#002855; --accent:#BA0C2F; --navy:#0A1A2E; --snow:#F5F8FB; --slate:#5B6B7B; --line:#e4ebf1; }
+  html,body{ font-family:'Open Sans',system-ui,sans-serif; color:var(--navy); background:#525a66; -webkit-font-smoothing:antialiased; }
+
+  .page{ width:794px; height:1123px; margin:0 auto; background:#fff; overflow:hidden; position:relative;
+    box-shadow:0 18px 50px rgba(0,0,0,.35); -webkit-print-color-adjust:exact; print-color-adjust:exact; display:flex; flex-direction:column; }
+
+  /* Header */
+  .head{ background:linear-gradient(125deg,#001523 0%,#002855 42%,#00629B 82%); color:#fff; padding:16px 30px 14px; position:relative; flex-shrink:0; }
+  .head::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:4px; background:linear-gradient(90deg,var(--accent),#7fd4ff); }
+  .brandrow{ display:flex; align-items:center; justify-content:space-between; gap:14px; }
+  .lockup{ display:inline-flex; align-items:center; gap:10px; }
+  .wm1{ font-weight:800; font-size:16px; line-height:1; }
+  .wm1 em{ font-style:normal; color:#7fd4ff; }
+  .wm2{ display:block; font-size:8.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:#a9c9dd; margin-top:4px; }
+  .kicker{ font-size:9px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:#7fd4ff; text-align:right; line-height:1.4; }
+  .hrow{ display:flex; align-items:flex-end; justify-content:space-between; gap:16px; margin-top:10px; }
+  .cfp{ font-size:30px; font-weight:800; letter-spacing:-.01em; line-height:1; }
+  .cfp em{ font-style:normal; color:#7fd4ff; }
+  .conf{ font-size:12px; font-weight:700; color:#eaf5fd; margin-top:5px; }
+  .deadline{ display:inline-flex; align-items:center; gap:7px; padding:6px 12px; border-radius:999px;
+    background:linear-gradient(90deg,var(--accent),#8f0a24); font-size:11px; font-weight:800; white-space:nowrap; }
+  .deadline .dot{ width:7px; height:7px; border-radius:50%; background:#fff; }
+  .meta{ display:flex; flex-wrap:wrap; gap:6px; margin-top:11px; }
+  .pill{ background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22); border-radius:999px; padding:4px 11px; font-size:10.5px; font-weight:600; }
+  .pill b{ color:#fff; }
+
+  /* Scope strip */
+  .scope{ padding:9px 30px; background:var(--snow); border-bottom:1px solid var(--line); font-size:11px; line-height:1.45; color:#33465a; flex-shrink:0; }
+  .scope b{ color:var(--navy); }
+
+  /* Two-column body */
+  .cols{ display:grid; grid-template-columns:1.02fr .98fr; gap:0; flex:1; min-height:0; }
+  .col{ padding:16px 26px; display:flex; flex-direction:column; justify-content:space-between; }
+  .col.left{ border-right:1px solid var(--line); }
+
+  .eyebrow{ color:var(--accent); font-weight:800; letter-spacing:.09em; text-transform:uppercase; font-size:10.5px; }
+  h2{ font-size:13.5px; font-weight:800; margin:2px 0 7px; color:var(--navy); }
+  section{ margin-bottom:14px; }
+  section:last-child{ margin-bottom:0; }
+
+  .tracks{ display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  .track{ border:1px solid var(--line); border-left:3px solid var(--ieee); border-radius:7px; padding:7px 9px; background:#fbfdff; }
+  .track b{ font-size:11px; color:var(--navy); }
+  .track span{ display:block; font-size:9.2px; color:var(--slate); line-height:1.4; margin-top:2px; }
+
+  ul.clean{ list-style:none; }
+  ul.clean > li{ position:relative; padding-left:15px; margin-bottom:7px; font-size:11px; line-height:1.45; color:#33465a; }
+  ul.clean > li::before{ content:""; position:absolute; left:0; top:6px; width:5px; height:5px; border-radius:50%; background:var(--ieee); }
+  ul.clean b{ color:var(--navy); }
+
+  table.dates{ width:100%; border-collapse:collapse; font-size:11px; }
+  table.dates td{ padding:5.5px 0; border-bottom:1px dashed #dbe4ec; }
+  table.dates td.d{ text-align:right; color:var(--ieee); font-weight:800; white-space:nowrap; }
+  table.dates tr.hi td{ color:var(--accent); }
+  table.dates tr:last-child td{ border-bottom:0; }
+
+  table.fees{ width:100%; border-collapse:collapse; font-size:10.5px; }
+  table.fees th{ background:var(--ieee); color:#fff; text-align:left; padding:6px 9px; font-size:10px; font-weight:700; }
+  table.fees td{ padding:6px 9px; border-bottom:1px solid var(--line); }
+  table.fees tr:nth-child(even) td{ background:var(--snow); }
+
+  .comm{ font-size:10.5px; line-height:1.55; color:#33465a; }
+  .comm .role{ font-weight:800; color:var(--ieee); font-size:9.5px; letter-spacing:.05em; text-transform:uppercase; }
+
+  .submit{ background:linear-gradient(135deg,var(--ieee-dark),#013d61); color:#fff; border-radius:11px; padding:10px 12px; margin-top:2px; }
+  .submit .s1{ font-size:9px; letter-spacing:.1em; text-transform:uppercase; color:#7fd4ff; font-weight:700; }
+  .submit .s2{ font-size:12px; font-weight:800; margin-top:2px; }
+  .submit .s3{ font-size:9.5px; color:#cfe4f3; margin-top:6px; word-break:break-all; background:rgba(255,255,255,.1); border-radius:6px; padding:5px 7px; }
+  .submit .s4{ font-size:9.5px; color:#dff1ff; font-weight:600; margin-top:6px; }
+
+  .note{ font-size:8.7px; color:var(--slate); line-height:1.4; margin-top:4px; }
+
+  /* Footer */
+  .foot{ flex-shrink:0; border-top:1px solid var(--line); padding:7px 30px; display:flex; justify-content:space-between; align-items:center; gap:14px; font-size:9px; color:var(--slate); background:#fff; }
+  .foot b{ color:var(--ieee); }
+  .foot .tag{ font-weight:700; color:var(--ieee-dark); font-size:10px; }
+
+  .hint{ max-width:794px; margin:16px auto; background:#fff; border-radius:10px; padding:10px 16px; font-size:12px; color:var(--slate); text-align:center; }
+  .hint b{ color:var(--ieee); }
+
+  @media print{
+    @page{ size:A4; margin:0; }
+    html,body{ background:#fff; width:210mm; height:297mm; }
+    .hint{ display:none; }
+    /* 296mm (1mm under A4) + overflow:hidden prevents a rounding-overflow blank 2nd page */
+    .page{ box-shadow:none; width:210mm; height:296mm; min-height:0; overflow:hidden; }
+  }
+</style>
+</head>
+<body>
+  <div class="hint">🖨️ <b>To export:</b> press <b>Ctrl/Cmd + P</b> → Destination <b>Save as PDF</b> → Paper size <b>A4</b>, Margins <b>None</b>. (Screen-only tip.)</div>
+
+  <div class="page">
+    <!-- HEADER -->
+    <div class="head">
+      <div class="brandrow">
+        <div class="lockup">
+          <svg width="38" height="38" viewBox="0 0 48 48" aria-hidden="true">
+            <rect width="48" height="48" rx="11" fill="#00629B"/>
+            <circle cx="31" cy="15" r="4" fill="#BA0C2F"/>
+            <path d="M4 38 L15 18 L22 28 L30 12 L37 24 L44 16 L44 38 Z" fill="#ffffff" opacity=".95"/>
+            <path d="M4 38 L44 38" stroke="#7fd4ff" stroke-width="2"/>
+          </svg>
+          <span><span class="wm1">NEP<em>CON</em> 2026</span><span class="wm2">IEEE Nepal Section</span></span>
+        </div>
+        <div class="kicker">International Signature<br>Conference · Record #71018</div>
+      </div>
+      <div class="hrow">
+        <div>
+          <div class="cfp">CALL FOR <em>PAPERS</em></div>
+          <div class="conf">2026 IEEE NEPCON · International Signature Conference of the IEEE Nepal Section</div>
+        </div>
+        <div class="deadline"><span class="dot"></span>Submit by 15 Sep 2026</div>
+      </div>
+      <div class="meta">
+        <span class="pill">🗓️ <b>December 11–13, 2026</b></span>
+        <span class="pill">📍 <b>Kathmandu, Nepal</b></span>
+        <span class="pill">📚 <b>Intended for IEEE Xplore</b></span>
+        <span class="pill">🌐 <b>ieeenepcon.github.io</b></span>
+      </div>
+    </div>
+
+    <!-- SCOPE -->
+    <div class="scope">The <b>2026 IEEE NEPCON</b> gathers researchers, academicians, and industry professionals to present the latest
+    advancements in emerging computing and engineering domains — from computing systems and communication technologies to intelligent
+    sensing and digital solutions. We invite <b>original, unpublished</b> papers not under review or accepted elsewhere.</div>
+
+    <!-- TWO COLUMNS -->
+    <div class="cols">
+      <!-- LEFT -->
+      <div class="col left">
+        <section>
+          <span class="eyebrow">Topics of Interest</span>
+          <h2>Eight tracks</h2>
+          <div class="tracks">
+            <div class="track"><b>1 · Core Computing</b><span>Algorithms &amp; data structures, languages &amp; compilers, OS, architecture, databases, software engineering.</span></div>
+            <div class="track"><b>2 · Networking &amp; Security</b><span>Networks, internet technologies, cybersecurity, privacy, cryptography.</span></div>
+            <div class="track"><b>3 · AI &amp; Data</b><span>Machine learning, data science, NLP, computer vision.</span></div>
+            <div class="track"><b>4 · Cloud, Distributed &amp; HPC</b><span>Cloud, parallel &amp; edge computing, HPC, virtualization.</span></div>
+            <div class="track"><b>5 · Emerging Technologies</b><span>IoT, blockchain, quantum, neuromorphic &amp; biocomputing.</span></div>
+            <div class="track"><b>6 · Human-Centric &amp; Applied</b><span>HCI, graphics, VR/AR, mobile development, game design.</span></div>
+            <div class="track"><b>7 · Robotics &amp; Intelligent Sys.</b><span>Robotics and autonomous systems.</span></div>
+            <div class="track"><b>8 · Societal &amp; Ethical Aspects</b><span>Ethics, and responsible &amp; trustworthy AI.</span></div>
+          </div>
+        </section>
+
+        <section>
+          <span class="eyebrow">Submission Guidelines</span>
+          <h2>How to submit</h2>
+          <ul class="clean">
+            <li>Use the <b>official IEEE conference template</b> (2-column). Max <b>10 pages</b>; fee covers up to 6 pages, each extra page <b>USD 5</b>.</li>
+            <li>Papers must be original, unpublished, in English, and screened for plagiarism.</li>
+            <li>Submit electronically via <b>ConfConnects</b>. All papers are peer-reviewed by the Technical Program Committee.</li>
+            <li>On acceptance, complete the <b>IEEE eCF copyright form</b> and register at least one author by 17 Nov 2026.</li>
+          </ul>
+        </section>
+
+        <section>
+          <span class="eyebrow">Publication</span>
+          <h2>Intended for IEEE Xplore</h2>
+          <ul class="clean">
+            <li>Accepted, registered, and presented papers are intended for submission to <b>IEEE Xplore</b>, subject to the publisher's approval and IEEE quality standards.</li>
+          </ul>
+        </section>
+
+        <section>
+          <span class="eyebrow">Venue &amp; Presentation</span>
+          <h2>Kathmandu, Nepal</h2>
+          <ul class="clean">
+            <li>Held in <b>Kathmandu</b>; the exact venue is announced on the conference website. Visa-on-arrival is available for many nationalities at Tribhuvan International Airport.</li>
+            <li>The program features peer-reviewed presentations, keynote addresses, and technical sessions. <b>Online presentation</b> is permitted (virtual presenters are ineligible for the conference kit).</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="col right">
+        <section>
+          <span class="eyebrow">Important Dates</span>
+          <h2>Deadlines</h2>
+          <table class="dates">
+            <tr class="hi"><td><b>Paper Submission</b></td><td class="d">15 Sep 2026</td></tr>
+            <tr><td>Acceptance Notification</td><td class="d">10 Nov 2026</td></tr>
+            <tr><td>Camera-Ready Submission</td><td class="d">17 Nov 2026</td></tr>
+            <tr><td>Author Registration</td><td class="d">17 Nov 2026</td></tr>
+            <tr><td>Conference</td><td class="d">11–13 Dec 2026</td></tr>
+          </table>
+        </section>
+
+        <section>
+          <span class="eyebrow">Registration Fees</span>
+          <h2>Author &amp; delegate rates</h2>
+          <table class="fees">
+            <tr><th>Category</th><th>Regular</th><th>Late</th></tr>
+            <tr><td>IEEE Member</td><td>USD 125</td><td>USD 150</td></tr>
+            <tr><td>Non-IEEE</td><td>USD 150</td><td>USD 200</td></tr>
+          </table>
+          <p class="note">Late rates apply after 17 Nov 2026. Bank / gateway charges &amp; taxes apply per aggregator norms. Fees are non-refundable and non-transferable.</p>
+        </section>
+
+        <section>
+          <span class="eyebrow">Organizing Committee</span>
+          <h2>Committee</h2>
+          <div class="comm">
+            <span class="role">General Chairs:</span> Dr. Arun K. Timalsina (IOE, TU, Nepal); Prof. Fahimuddin Saik (Annamacharya Univ., India).
+            <span class="role">TPC Chair:</span> Prof. Naresh Babu Muppalaneni (IIITDM, India).
+            <span class="role">Finance:</span> Mr. Bigyan Shrestha (UTKHP); Prof. Ramesh Shrestha (Acumen).
+            <span class="role">Publication:</span> Prof. B. Abdul Raheem (JBREC, India). Plus a 26-member TPC.
+          </div>
+        </section>
+
+        <section>
+          <span class="eyebrow">Submit &amp; Contact</span>
+          <div class="submit">
+            <div class="s1">Submit via ConfConnects</div>
+            <div class="s2">Submit your paper →</div>
+            <div class="s3">app.confconnects.com/conference/m8BpmCrWuCTHCgJbGHs0</div>
+            <div class="s4">✉ nepconsupport@gmail.com &nbsp;·&nbsp; 🌐 ieeenepcon.github.io</div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="foot">
+      <div><b>2026 IEEE NEPCON</b> · IEEE Conference Record #71018 · Kathmandu, Nepal · Dec 11–13, 2026</div>
+      <div class="tag">Publish · Present · Connect</div>
+    </div>
+  </div>
+</body>
+</html>
