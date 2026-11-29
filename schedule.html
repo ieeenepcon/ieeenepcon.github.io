@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Draft Schedule — 2026 IEEE NEPCON</title>
+<meta name="description" content="Technical programme of 2026 IEEE NEPCON, International Signature Conference of IEEE Nepal Section, 11–13 December 2026, Kathmandu, Nepal.">
+<style>
+:root{
+  --paper:#f7f4ee; --card:#fffdf9; --ink:#1d2433; --ink2:#4a5263; --muted:#7a8191;
+  --rule:#e3ddd1; --rule2:#cfc6b6;
+  --crimson:#9e1b32; --crimson-soft:#f6e7e9; --navy:#14325c; --navy-soft:#e6ecf5;
+  --gold:#b8862b; --gold-soft:#f7efdc; --green:#2f6b4f; --green-soft:#e3f0e8;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --mono:"Cascadia Mono",Consolas,"SFMono-Regular",Menlo,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--navy)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* masthead */
+.mast{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.mast .ridge{position:absolute;left:0;right:0;bottom:0;width:100%;height:120px;opacity:.16}
+.mast .wrap{position:relative;padding-top:36px;padding-bottom:56px}
+.kicker{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#f0c9cf}
+.mast h1{font:600 clamp(34px,5vw,56px)/1.05 var(--serif);margin:14px 0 6px;letter-spacing:-.01em}
+.mast h1 span{color:#f3b8c1;font-style:italic;font-weight:500}
+.mast .sub{font:400 18px/1.4 var(--serif);color:#dbe3f0;margin:0 0 22px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:14.5px;color:#e8edf6}
+.facts div{display:flex;flex-direction:column}
+.facts small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#9fb2d1}
+.facts b{font-weight:600}
+.flag{position:absolute;right:24px;top:30px;display:flex;flex-direction:column;align-items:flex-end;gap:6px;text-align:right}
+.flag .seal{border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:4px;font:600 12px/1.3 var(--sans);letter-spacing:.06em}
+.flag .seal b{display:block;font:600 20px/1.1 var(--serif);letter-spacing:0}
+
+/* sticky bar */
+.draft{background:#fbf1d9;border-bottom:1px solid #ead7a6;color:#3d2f0c}
+.draft .wrap{display:flex;gap:14px;align-items:flex-start;padding-top:14px;padding-bottom:14px}
+.draft p{margin:0;font-size:15px;line-height:1.55}
+.draft-tag{flex:none;font:700 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;background:var(--crimson);color:#fff;padding:7px 10px;border-radius:3px;margin-top:2px}
+.bar{position:sticky;top:0;z-index:20;background:rgba(255,253,249,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;gap:6px;height:56px;overflow-x:auto;white-space:nowrap}
+.bar a{font:600 13px/1 var(--sans);color:var(--ink2);text-decoration:none;padding:9px 9px;border-radius:999px}
+.bar a:hover{background:var(--navy-soft);color:var(--navy)}
+.bar .sp{flex:1}
+.bar a span{font-weight:400;color:var(--muted);margin-left:6px}
+.bar .mail{background:var(--crimson);color:#fff}
+.bar .mail:hover{background:#7f1427;color:#fff}
+
+/* sections */
+section.blk{padding:52px 0 8px}
+.eyebrow{font:700 11.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--crimson);margin-bottom:10px}
+h2{font:600 30px/1.2 var(--serif);margin:0 0 10px;letter-spacing:-.005em}
+.lead{font-size:16.5px;color:var(--ink2);max-width:780px;margin:0 0 22px}
+
+/* welcome */
+.welcome{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;margin-top:34px}
+.letter{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:28px 30px;box-shadow:0 10px 30px -18px rgba(20,50,92,.35)}
+.letter h2{font-size:24px}
+.letter p{margin:0 0 12px;color:var(--ink2)}
+.letter .sign{font:italic 500 16px/1.4 var(--serif);color:var(--ink);margin-top:14px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:18px 20px}
+.stat b{display:block;font:600 34px/1 var(--serif);color:var(--navy)}
+.stat span{font-size:13px;color:var(--muted)}
+.stat.wide{grid-column:1/-1;background:var(--crimson-soft);border-color:#ecc8ce}
+.stat.wide b{font-size:19px;color:var(--crimson);font-family:var(--sans)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:st}
+.step{background:var(--card);border:1px solid var(--rule);border-top:3px solid var(--navy);border-radius:4px;padding:18px}
+.step:before{counter-increment:st;content:"Step " counter(st);font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.step h3{font:600 17px/1.3 var(--serif);margin:8px 0 6px}
+.step p{margin:0;font-size:14px;color:var(--ink2)}
+
+/* finder */
+.finder{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:16px;align-items:end;margin-top:18px}
+.finder label{display:block;font:600 12.5px/1 var(--sans);color:var(--ink2);margin-bottom:8px}
+.finder input,.finder select{width:100%;font:15px var(--sans);padding:11px 13px;border:1px solid var(--rule2);border-radius:4px;background:#fff;color:var(--ink)}
+.finder input:focus,.finder select:focus{outline:2px solid var(--navy);outline-offset:1px}
+.finder .tz{min-width:270px}
+#hits{grid-column:1/-1;font-size:14px;color:var(--ink2);min-height:0}
+#hits:empty{display:none}
+#hits a{display:inline-block;margin:4px 8px 0 0;padding:4px 10px;border-radius:999px;background:var(--navy-soft);text-decoration:none;font-weight:600;font-size:13px}
+
+/* glance */
+.glance{background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:auto;margin-bottom:22px}
+.glance table{width:100%;border-collapse:collapse;min-width:860px}
+.glance caption{text-align:left;padding:14px 18px;font:600 18px/1.2 var(--serif);border-bottom:1px solid var(--rule);background:#fbf8f2}
+.glance th,.glance td{border-bottom:1px solid var(--rule);padding:10px 12px;vertical-align:top;text-align:left}
+.glance thead th{font:700 11px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:#fbf8f2}
+.glance tbody th{width:96px;font:600 14px/1.2 var(--mono);color:var(--navy);white-space:nowrap}
+.glance tbody th small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:3px}
+.glance tr.plen td{background:var(--navy-soft)}
+.glance tr.plen td b{color:var(--navy);font-family:var(--serif);font-size:16px}
+.glance tr.brk td{background:#f3f0ea;color:var(--muted);font-size:13.5px}
+.glance td>span{display:block;font-size:13px;color:var(--ink2)}
+.glance td.empty{color:var(--rule2);text-align:center}
+a.g{display:block;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.35;padding:2px 0}
+a.g:hover{color:var(--crimson)}
+.gid{display:inline-block;font:700 11.5px/1 var(--mono);background:var(--navy);color:#fff;padding:3px 6px;border-radius:3px;margin-right:6px}
+a.g em{display:block;font-style:normal;color:var(--muted);font-size:12px;margin-top:2px}
+
+/* days */
+.day{padding-top:44px}
+.day-head{display:flex;align-items:center;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:22px}
+.day-num{font:600 13px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;background:var(--crimson);color:#fff;padding:10px 14px;border-radius:3px}
+.day-head h2{margin:0;font-size:28px}
+.day-head p{margin:2px 0 0;color:var(--muted);font-size:14px}
+.plen-card{display:grid;grid-template-columns:200px 1fr;gap:20px;background:var(--navy-soft);border-left:4px solid var(--navy);border-radius:4px;padding:16px 20px;margin-bottom:12px}
+.pc-time{font:600 16px/1.4 var(--mono);color:var(--navy)}
+.pc-body h4{margin:0 0 4px;font:600 19px/1.3 var(--serif)}
+.pc-body p{margin:0;color:var(--ink2);font-size:14.5px}
+.pc-note{margin-top:8px!important;font-size:13.5px!important}
+.slot-h{font:600 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin:30px 0 14px;display:flex;align-items:center;gap:12px}
+.slot-h:after{content:"";flex:1;height:1px;background:var(--rule2)}
+.ses-grid{display:grid;gap:18px}
+.ses{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:20px 22px;scroll-margin-top:72px}
+.ses:target{outline:3px solid var(--gold);outline-offset:2px}
+.ses-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+.ses-id{display:flex;gap:10px;align-items:center}
+.sid{font:700 14px/1 var(--mono);background:var(--navy);color:#fff;padding:6px 9px;border-radius:3px}
+.room{font:600 12.5px/1 var(--sans);color:var(--navy);background:var(--navy-soft);padding:6px 10px;border-radius:999px}
+.room.inperson{color:var(--green);background:var(--green-soft)}
+.ses-time{font:600 15px/1 var(--mono);color:var(--ink)}
+.dash{margin:0 4px;color:var(--muted)}
+.zone{font:700 10.5px/1 var(--sans);letter-spacing:.1em;color:var(--crimson);margin-left:6px;vertical-align:2px}
+.ses h4{font:600 21px/1.3 var(--serif);margin:12px 0 12px}
+.ses-meta{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:10px 22px;padding:12px 0 14px;border-top:1px dashed var(--rule2);border-bottom:1px dashed var(--rule2);font-size:14.5px}
+.lbl{display:block;font:700 10.5px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.tba{color:var(--muted);font-style:italic}
+.join{display:inline-block;background:var(--crimson);color:#fff;text-decoration:none;font:600 13.5px/1 var(--sans);padding:8px 13px;border-radius:4px}
+.join:hover{background:#7f1427}
+.join.off{background:#efe9df;color:var(--muted);font-weight:500;font-style:italic}
+.tbl-wrap{overflow-x:auto}
+table.papers{width:100%;border-collapse:collapse;margin-top:6px;font-size:14.5px;min-width:720px}
+table.papers th{font:700 10.5px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:left;padding:10px 8px;border-bottom:1px solid var(--rule2)}
+table.papers td{padding:11px 8px;border-bottom:1px solid var(--rule);vertical-align:top}
+table.papers tr:last-child td{border-bottom:0}
+.c-no{width:28px;color:var(--muted)}
+.c-t{width:88px;font-family:var(--mono);font-size:13.5px;color:var(--navy);white-space:nowrap}
+.c-id{width:84px;font-family:var(--mono);font-size:14px}
+.c-title{font-weight:500;line-height:1.45}
+.c-au{width:34%}
+.au{display:block;font-weight:600;font-size:14px}
+.af{display:block;font-size:13px;color:var(--ink2);line-height:1.4;margin-top:2px}
+.muted{color:var(--muted);font-weight:400;font-style:italic}
+time small{font-family:var(--sans)}
+time .nd{font:700 10px/1 var(--sans);color:var(--crimson);margin-left:3px;vertical-align:3px}
+tr.hit td{background:var(--gold-soft)}
+
+/* guidelines */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:22px 24px}
+.panel h3{font:600 20px/1.3 var(--serif);margin:0 0 4px}
+.panel .ps{color:var(--muted);font-size:14px;margin:0 0 12px}
+.panel ol,.panel ul{margin:0;padding-left:20px}
+.panel li{margin:0 0 9px;color:var(--ink2)}
+.panel li b{color:var(--ink)}
+.panel h5{font:700 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--crimson);margin:18px 0 10px}
+.namebox{display:inline-block;font:600 14px/1 var(--mono);background:var(--navy-soft);color:var(--navy);padding:5px 9px;border-radius:3px}
+.ieee{background:#fff;border:1px solid var(--rule2);border-left:4px solid var(--gold);border-radius:4px;padding:20px 24px;margin-top:20px}
+.ieee h3{font:600 19px/1.3 var(--serif);margin:0 0 10px}
+.ieee ul{margin:0;padding-left:20px}
+.ieee li{margin-bottom:8px;color:var(--ink2)}
+
+/* zones table */
+.zt{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--rule);border-radius:6px;overflow:hidden;font-size:14px;min-width:760px}
+.zt th,.zt td{padding:9px 12px;border-bottom:1px solid var(--rule);text-align:left;white-space:nowrap}
+.zt thead th{background:#fbf8f2;font:700 10.5px/1.3 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.zt td{font-family:var(--mono)}
+.zt td:first-child{font-family:var(--sans);font-weight:600;color:var(--ink)}
+.zt td.base{background:var(--crimson-soft);color:var(--crimson);font-weight:700}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:stretch}
+.mailcard{background:var(--navy);color:#fff;border-radius:6px;padding:28px 30px}
+.mailcard h3{font:600 22px/1.3 var(--serif);margin:0 0 8px}
+.mailcard p{color:#d4def0;margin:0 0 14px}
+.mailcard a.big{display:inline-block;font:600 22px/1.2 var(--mono);color:#fff;background:rgba(255,255,255,.1);padding:12px 16px;border-radius:4px;text-decoration:none;border:1px solid rgba(255,255,255,.25);word-break:break-all}
+.mailcard a.big:hover{background:rgba(255,255,255,.18)}
+.mailcard .tpl{margin-top:18px;background:rgba(0,0,0,.18);border-radius:4px;padding:14px 16px;font:13.5px/1.6 var(--mono);color:#e8eef8}
+.notice{background:var(--crimson-soft);border:1px solid #ecc8ce;border-radius:6px;padding:24px 26px}
+.notice h3{font:600 19px/1.3 var(--serif);color:var(--crimson);margin:0 0 10px}
+.notice p{margin:0 0 10px;color:var(--ink2)}
+
+footer{margin-top:60px;background:#10213d;color:#b9c6dc;font-size:13.5px}
+footer .wrap{padding:30px 24px}
+footer b{color:#fff}
+footer a{color:#fff}
+footer p{margin:0 0 8px}
+
+@media (max-width:900px){
+  .welcome,.cols,.contact{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .flag{position:static;align-items:flex-start;margin-top:18px}
+  .ses-meta{grid-template-columns:1fr}
+  .plen-card{grid-template-columns:1fr;gap:6px}
+  .finder{grid-template-columns:1fr}
+  .finder .tz{min-width:0}
+}
+@media (max-width:560px){.steps{grid-template-columns:1fr}.wrap{padding:0 16px}}
+@media print{
+  .bar,.finder,.steps,.join.off{display:none}
+  body{background:#fff;font-size:11.5px}
+  .mast{background:#fff;color:#000}.mast .sub,.facts,.kicker{color:#000}
+  .ses,.panel,.glance{break-inside:avoid;box-shadow:none}
+  .day{break-before:page}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="mast">
+  <svg class="ridge" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 120 L0 92 L70 70 L130 84 L210 40 L260 62 L330 22 L390 58 L450 46 L520 76 L590 34 L640 50 L700 8 L760 52 L820 38 L880 70 L950 30 L1010 60 L1070 44 L1130 74 L1200 56 L1200 120 Z" fill="#fff"/></svg>
+  <div class="wrap">
+    <div class="kicker">Draft Schedule · Technical Programme</div>
+    <h1>2026 IEEE NEPCON <span>Draft Schedule</span></h1>
+    <p class="sub">International Signature Conference of IEEE Nepal Section · Computing · Communication · Intelligent Sensing</p>
+    <div class="facts">
+      <div><small>Dates</small><b>11–13 December 2026</b></div>
+      <div><small>Venue &amp; mode</small><b>Kathmandu, Nepal · Hybrid (in person & online)</b></div>
+      <div><small>Base time zone</small><b>Nepal Time (NPT, UTC+05:45)</b></div>
+      <div><small>Official contact</small><b>nepconsupport@gmail.com</b></div>
+    </div>
+    <div class="flag"><div class="seal">IEEE Conference Record<b>#71018</b></div></div>
+  </div>
+</header>
+
+<div class="draft" role="note"><div class="wrap">
+  <span class="draft-tag">Draft</span>
+  <p><b>This is a draft schedule, shared in advance for your convenience.</b> Sessions, timings, chairs and joining links may still change. <b>The schedule available on this website on 10 December 2026 will be considered final.</b> Kindly check this page again on that date.</p>
+</div></div>
+
+<nav class="bar" aria-label="Programme sections"><div class="wrap">
+  <a href="./">← Conference website</a><a href="#glance">At a glance</a><a href="#day1"><b>Day 1</b><span>11 Dec</span></a><a href="#day2"><b>Day 2</b><span>12 Dec</span></a><a href="#day3"><b>Day 3</b><span>13 Dec</span></a><a href="#authors">For authors</a><a href="#chairs">For session chairs</a><a href="#ieee">IEEE policy</a><a href="#zones">Local times</a>
+  <span class="sp"></span><a class="mail" href="#contact">Contact by email</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="welcome" class="welcome">
+  <div class="letter">
+    <div class="eyebrow">A warm welcome</div>
+    <h2>Dear Authors, Session Chairs and Delegates,</h2>
+    <p>It is our pleasure to welcome you to 2026 IEEE NEPCON. Thank you for choosing to share your research with us. This page contains everything you need for the conference: your session, its time, your session chairs, and the joining link.</p>
+    <p>All times on this page are in <b>Nepal Time (NPT, UTC+05:45)</b>. If you are joining from another country, please use the <a href="#finder">time-zone selector</a> below to see every time in your own local time.</p>
+    <p><b>Please note:</b> this is a <b>draft schedule</b>. The schedule available on this website on <b>10 December 2026</b> will be considered final.</p>
+    <p>Should you need any help, please write to us at <a href="mailto:nepconsupport@gmail.com"><b>nepconsupport@gmail.com</b></a>. We will be glad to assist you.</p>
+    <p class="sign">With warm regards,<br>Organizing Committee, 2026 IEEE NEPCON</p>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>3</b><span>conference days</span></div>
+    <div class="stat"><b>29</b><span>technical sessions</span></div>
+    <div class="stat"><b>142</b><span>papers in the programme</span></div>
+    <div class="stat"><b>12 min</b><span>per paper: 10 min talk + 2 min Q&amp;A</span></div>
+    <div class="stat wide"><b>Email is our only official channel</b><span>nepconsupport@gmail.com · there is no official WhatsApp group</span></div>
+  </div>
+</section>
+
+<section class="blk" id="finder">
+  <div class="eyebrow">Find your session</div>
+  <h2>Your session in four easy steps</h2>
+  <div class="steps">
+    <div class="step"><h3>Find your Paper ID</h3><p>Type your Paper ID or name in the search box below. Your session will be highlighted.</p></div>
+    <div class="step"><h3>Check your time</h3><p>Choose your country's time zone. Every time on the page will change to your local time.</p></div>
+    <div class="step"><h3>Prepare your slides</h3><p>Ten to twelve slides in 16:9 format suit a 10-minute talk. You may use our <a href="NEPCON2026_Presentation_Template.pptx" download><b>presentation template (PPTX)</b></a>.</p></div>
+    <div class="step"><h3>Join 10 minutes early</h3><p>Use the joining link given with your session. Rename yourself as <span class="namebox">PaperID – Name</span>.</p></div>
+  </div>
+  <div class="finder">
+    <div><label for="q">Search by Paper ID, author name, title word or session number</label><input id="q" type="search" placeholder="e.g. 123456, your surname, a title word, or S05" autocomplete="off"></div>
+    <div class="tz"><label for="tz">Show all times in</label>
+      <select id="tz">
+        <option value="345">Nepal Time — NPT (UTC+05:45)</option>
+        <option value="330">India — IST (UTC+05:30)</option>
+        <option value="420">Vietnam — ICT (UTC+07:00)</option>
+        <option value="480">Philippines — PHT (UTC+08:00)</option>
+        <option value="0">United Kingdom — GMT (UTC+00:00)</option>
+        <option value="-300">USA Eastern — EST (UTC−05:00)</option>
+        <option value="-360">USA Central — CST (UTC−06:00)</option>
+        <option value="local">My device's time zone</option>
+      </select></div>
+    <div id="hits" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="blk" id="glance">
+  <div class="eyebrow">Programme at a glance</div>
+  <h2>Three days at a glance</h2>
+  <p class="lead">Select a session to go straight to its papers, chairs and joining link. The inaugural ceremony and keynote addresses run from <b>09:45 to 11:00 NPT</b>, and technical sessions begin at <b>11:15 NPT</b> each day.</p>
+  <div class="glance"><table><caption>Day 1 · Friday, 11 December 2026</caption><thead><tr><th>Time (NPT)</th><th>Conference Hall (in person)</th><th>Online Room 1</th><th>Online Room 2</th><th>Online Room 3</th><th>Online Room 4</th></tr></thead><tbody><tr class="plen"><th scope="row"><time data-t="09:45" data-d="2026-12-11">09:45</time><small><time data-t="10:15" data-d="2026-12-11">10:15</time></small></th><td colspan="5"><b>Inaugural Ceremony</b><span>Lighting of the lamp · Welcome address · Address by IEEE Nepal Section · Conference overview · Release of the programme</span></td></tr><tr class="plen"><th scope="row"><time data-t="10:15" data-d="2026-12-11">10:15</time><small><time data-t="11:00" data-d="2026-12-11">11:00</time></small></th><td colspan="5"><b>Keynote Address I</b><span>Speaker and talk title to be announced</span></td></tr><tr class="brk"><th scope="row"><time data-t="11:00" data-d="2026-12-11">11:00</time><small><time data-t="11:15" data-d="2026-12-11">11:15</time></small></th><td colspan="5"><b>Tea break &amp; room change</b><span>Presenters please move to their session room and rename themselves</span></td></tr><tr><th scope="row"><time data-t="11:15" data-d="2026-12-11">11:15</time><small><time data-t="12:15" data-d="2026-12-11">12:15</time></small></th><td><a class="g" href="#S01"><span class="gid">S01</span>In-Person Technical Session<em>5 papers</em></a></td><td><a class="g" href="#S02"><span class="gid">S02</span>Software Engineering, Agentic AI &amp; Blockchain – I<em>5 papers</em></a></td><td><a class="g" href="#S03"><span class="gid">S03</span>Applied AI, NLP &amp; Data Analytics – I<em>5 papers</em></a></td><td><a class="g" href="#S04"><span class="gid">S04</span>Computing, Communication &amp; Intelligent Sensing – I<em>4 papers</em></a></td><td><a class="g" href="#S05"><span class="gid">S05</span>AI in Business, Education &amp; Society – I<em>5 papers</em></a></td></tr><tr><th scope="row"><time data-t="12:30" data-d="2026-12-11">12:30</time><small><time data-t="13:30" data-d="2026-12-11">13:30</time></small></th><td class="empty">—</td><td><a class="g" href="#S06"><span class="gid">S06</span>Software Engineering, Agentic AI &amp; Blockchain – II<em>5 papers</em></a></td><td><a class="g" href="#S07"><span class="gid">S07</span>Applied AI, NLP &amp; Data Analytics – II<em>5 papers</em></a></td><td><a class="g" href="#S08"><span class="gid">S08</span>Computing, Communication &amp; Intelligent Sensing – II<em>5 papers</em></a></td><td><a class="g" href="#S09"><span class="gid">S09</span>AI in Business, Education &amp; Society – II<em>5 papers</em></a></td></tr><tr class="brk"><th scope="row"><time data-t="13:30" data-d="2026-12-11">13:30</time><small><time data-t="14:15" data-d="2026-12-11">14:15</time></small></th><td colspan="5"><b>Lunch break</b></td></tr><tr><th scope="row"><time data-t="14:15" data-d="2026-12-11">14:15</time><small><time data-t="15:15" data-d="2026-12-11">15:15</time></small></th><td class="empty">—</td><td><a class="g" href="#S10"><span class="gid">S10</span>Computer Vision &amp; Human-Centric Computing<em>5 papers</em></a></td><td><a class="g" href="#S11"><span class="gid">S11</span>IoT, Wearables &amp; Intelligent Systems<em>5 papers</em></a></td><td><a class="g" href="#S12"><span class="gid">S12</span>Medical Image Analysis &amp; Clinical AI – I<em>5 papers</em></a></td><td class="empty">—</td></tr></tbody></table></div>
+  <div class="glance"><table><caption>Day 2 · Saturday, 12 December 2026</caption><thead><tr><th>Time (NPT)</th><th>Conference Hall (in person)</th><th>Online Room 1</th><th>Online Room 2</th><th>Online Room 3</th><th>Online Room 4</th></tr></thead><tbody><tr class="plen"><th scope="row"><time data-t="09:45" data-d="2026-12-12">09:45</time><small><time data-t="11:00" data-d="2026-12-12">11:00</time></small></th><td colspan="5"><b>Keynote Address II</b><span>Speaker and talk title to be announced</span></td></tr><tr class="brk"><th scope="row"><time data-t="11:00" data-d="2026-12-12">11:00</time><small><time data-t="11:15" data-d="2026-12-12">11:15</time></small></th><td colspan="5"><b>Tea break &amp; room change</b></td></tr><tr><th scope="row"><time data-t="11:15" data-d="2026-12-12">11:15</time><small><time data-t="12:15" data-d="2026-12-12">12:15</time></small></th><td class="empty">—</td><td><a class="g" href="#S13"><span class="gid">S13</span>AI for Mental Health, Neurogenetics &amp; Legal Psychology – I<em>5 papers</em></a></td><td><a class="g" href="#S14"><span class="gid">S14</span>Biomedical Signal Processing &amp; Healthcare AI – I<em>5 papers</em></a></td><td><a class="g" href="#S15"><span class="gid">S15</span>Computing, Communication &amp; Intelligent Sensing – III<em>4 papers</em></a></td><td><a class="g" href="#S16"><span class="gid">S16</span>Robotics, Autonomous &amp; Sensing Systems<em>5 papers</em></a></td></tr><tr><th scope="row"><time data-t="12:30" data-d="2026-12-12">12:30</time><small><time data-t="13:30" data-d="2026-12-12">13:30</time></small></th><td class="empty">—</td><td><a class="g" href="#S17"><span class="gid">S17</span>AI for Mental Health, Neurogenetics &amp; Legal Psychology – II<em>4 papers</em></a></td><td><a class="g" href="#S18"><span class="gid">S18</span>Biomedical Signal Processing &amp; Healthcare AI – II<em>5 papers</em></a></td><td><a class="g" href="#S19"><span class="gid">S19</span>Computing, Communication &amp; Intelligent Sensing – IV<em>5 papers</em></a></td><td><a class="g" href="#S20"><span class="gid">S20</span>Distributed Systems, Networks &amp; Industrial AI<em>5 papers</em></a></td></tr><tr class="brk"><th scope="row"><time data-t="13:30" data-d="2026-12-12">13:30</time><small><time data-t="14:15" data-d="2026-12-12">14:15</time></small></th><td colspan="5"><b>Lunch break</b></td></tr><tr><th scope="row"><time data-t="14:15" data-d="2026-12-12">14:15</time><small><time data-t="15:15" data-d="2026-12-12">15:15</time></small></th><td class="empty">—</td><td><a class="g" href="#S21"><span class="gid">S21</span>Networking, Cybersecurity &amp; Privacy – I<em>5 papers</em></a></td><td><a class="g" href="#S22"><span class="gid">S22</span>Computing, Communication &amp; Intelligent Sensing – V<em>5 papers</em></a></td><td><a class="g" href="#S23"><span class="gid">S23</span>Computing, Communication &amp; Intelligent Sensing – VI<em>5 papers</em></a></td><td class="empty">—</td></tr></tbody></table></div>
+  <div class="glance"><table><caption>Day 3 · Sunday, 13 December 2026</caption><thead><tr><th>Time (NPT)</th><th>Conference Hall (in person)</th><th>Online Room 1</th><th>Online Room 2</th><th>Online Room 3</th><th>Online Room 4</th></tr></thead><tbody><tr class="plen"><th scope="row"><time data-t="09:45" data-d="2026-12-13">09:45</time><small><time data-t="11:00" data-d="2026-12-13">11:00</time></small></th><td colspan="5"><b>Keynote Address III</b><span>Speaker and talk title to be announced</span></td></tr><tr class="brk"><th scope="row"><time data-t="11:00" data-d="2026-12-13">11:00</time><small><time data-t="11:15" data-d="2026-12-13">11:15</time></small></th><td colspan="5"><b>Tea break &amp; room change</b></td></tr><tr><th scope="row"><time data-t="11:15" data-d="2026-12-13">11:15</time><small><time data-t="12:15" data-d="2026-12-13">12:15</time></small></th><td class="empty">—</td><td><a class="g" href="#S24"><span class="gid">S24</span>Networking, Cybersecurity &amp; Privacy – II<em>5 papers</em></a></td><td><a class="g" href="#S25"><span class="gid">S25</span>Computing, Communication &amp; Intelligent Sensing – VII<em>5 papers</em></a></td><td><a class="g" href="#S26"><span class="gid">S26</span>Computing, Communication &amp; Intelligent Sensing – VIII<em>5 papers</em></a></td><td class="empty">—</td></tr><tr><th scope="row"><time data-t="12:30" data-d="2026-12-13">12:30</time><small><time data-t="13:30" data-d="2026-12-13">13:30</time></small></th><td class="empty">—</td><td><a class="g" href="#S27"><span class="gid">S27</span>Computing, Communication &amp; Intelligent Sensing – IX<em>5 papers</em></a></td><td><a class="g" href="#S28"><span class="gid">S28</span>Computing, Communication &amp; Intelligent Sensing – X<em>5 papers</em></a></td><td><a class="g" href="#S29"><span class="gid">S29</span>Medical Image Analysis &amp; Clinical AI – II<em>5 papers</em></a></td><td class="empty">—</td></tr><tr class="brk"><th scope="row"><time data-t="13:30" data-d="2026-12-13">13:30</time><small><time data-t="13:45" data-d="2026-12-13">13:45</time></small></th><td colspan="5"><b>Short break</b></td></tr><tr class="plen"><th scope="row"><time data-t="13:45" data-d="2026-12-13">13:45</time><small><time data-t="14:30" data-d="2026-12-13">14:30</time></small></th><td colspan="5"><b>Valedictory Session</b><span>Conference report · Best Paper Awards · Vote of thanks</span></td></tr></tbody></table></div>
+</section>
+
+
+<section class="day" id="day1">
+  <div class="day-head">
+    <div class="day-num">Day 1</div>
+    <div><h2>Friday, 11 December 2026</h2><p>12 technical sessions · 59 papers</p></div>
+  </div>
+  
+  <div class="plen-card">
+    <div class="pc-time"><time data-t="09:45" data-d="2026-12-11">09:45</time><span class="dash">–</span><time data-t="10:15" data-d="2026-12-11">10:15</time> <span class="zone">NPT</span></div>
+    <div class="pc-body"><h4>Inaugural Ceremony</h4><p>Lighting of the lamp · Welcome address · Address by IEEE Nepal Section · Conference overview · Release of the programme</p><p class="pc-note">Conference hall, Kathmandu, and online for all participants. <span class="join off" title="The link will be published here before the session">Link to be published</span></p></div>
+  </div>
+  <div class="plen-card">
+    <div class="pc-time"><time data-t="10:15" data-d="2026-12-11">10:15</time><span class="dash">–</span><time data-t="11:00" data-d="2026-12-11">11:00</time> <span class="zone">NPT</span></div>
+    <div class="pc-body"><h4>Keynote Address I</h4><p>Speaker and talk title to be announced</p><p class="pc-note">Conference hall, Kathmandu, and online for all participants. <span class="join off" title="The link will be published here before the session">Link to be published</span></p></div>
+  </div>
+  <h3 class="slot-h">Technical Sessions · <time data-t="11:15" data-d="2026-12-11">11:15</time> – <time data-t="12:15" data-d="2026-12-11">12:15</time> NPT</h3><div class="ses-grid">
+<article class="ses" id="S01" data-search="s01 in-person technical session 551533  narendra vishwakarma 174673  ribesh acharya 591627  dipesh bhattarai 543438  cristian rey c. seco 743671  vikas gupta">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S01</span><span class="room inperson">Conference Hall · Kathmandu</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-11">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-11">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>In-Person Technical Session</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Venue</span>Conference hall, Kathmandu (venue details on the conference website)</div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-11">11:15</time></td><td class="c-id"><b>551533</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Narendra Vishwakarma</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-11">11:27</time></td><td class="c-id"><b>174673</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Ribesh Acharya</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-11">11:39</time></td><td class="c-id"><b>591627</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Dipesh Bhattarai</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-11">11:51</time></td><td class="c-id"><b>543438</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Cristian Rey C. Seco</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-11">12:03</time></td><td class="c-id"><b>743671</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Vikas Gupta</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S02" data-search="s02 software engineering, agentic ai &amp; blockchain – i 562328 llm-based policy-governed aerospace requirements engineering for continuous security, safety, and privacy constraint enforcement  382931 a data-driven approach to root cause prioritization for firmware regressions in large-scale embedded systems  335937 contextual-pattern discovery-based quality anomaly detection and reliability verification for petabyte-scale observability using scht and dqsa  033370 auctor systems multi-agent software development  147954 multi-agent ai tool for full-stack application generation ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S02</span><span class="room ">Online Room 1</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-11">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-11">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Software Engineering, Agentic AI &amp; Blockchain – I</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-11">11:15</time></td><td class="c-id"><b>562328</b></td><td class="c-title">LLM-Based Policy-Governed Aerospace Requirements Engineering for Continuous Security, Safety, and Privacy Constraint Enforcement</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-11">11:27</time></td><td class="c-id"><b>382931</b></td><td class="c-title">A Data-Driven Approach to Root Cause Prioritization for Firmware Regressions in Large-Scale Embedded Systems</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-11">11:39</time></td><td class="c-id"><b>335937</b></td><td class="c-title">Contextual-Pattern Discovery-Based Quality Anomaly Detection and Reliability Verification for Petabyte-Scale Observability using SCHT and DQSA</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-11">11:51</time></td><td class="c-id"><b>033370</b></td><td class="c-title">Auctor Systems multi-agent software development</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-11">12:03</time></td><td class="c-id"><b>147954</b></td><td class="c-title">Multi-agent AI tool for full-stack application generation</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S03" data-search="s03 applied ai, nlp &amp; data analytics – i 052560 cross-functional signal divergence for early detection of business decision risk: an explainable analytics framework  772784 a review of ai-based techniques for detecting fake job postings  878777 legal case similarity search with deep learning  682616 grievance ai civic complaint management  972345 farmvox telugu voice assistant for farmers ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S03</span><span class="room ">Online Room 2</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-11">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-11">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Applied AI, NLP &amp; Data Analytics – I</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-11">11:15</time></td><td class="c-id"><b>052560</b></td><td class="c-title">Cross-Functional Signal Divergence for Early Detection of Business Decision Risk: An Explainable Analytics Framework</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-11">11:27</time></td><td class="c-id"><b>772784</b></td><td class="c-title">A Review of AI-Based Techniques for Detecting Fake Job Postings</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-11">11:39</time></td><td class="c-id"><b>878777</b></td><td class="c-title">Legal case similarity search with deep learning</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-11">11:51</time></td><td class="c-id"><b>682616</b></td><td class="c-title">GRIEVANCE AI civic complaint management</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-11">12:03</time></td><td class="c-id"><b>972345</b></td><td class="c-title">FarmVox Telugu voice assistant for farmers</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S04" data-search="s04 computing, communication &amp; intelligent sensing – i 132755  pham mai huong 780191  sy-hung bach 878188  sy-hung bach 914292  ngoc-thanh nguyen">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S04</span><span class="room ">Online Room 3</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-11">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-11">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – I</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-11">11:15</time></td><td class="c-id"><b>132755</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Pham Mai Huong</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-11">11:27</time></td><td class="c-id"><b>780191</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Sy-Hung Bach</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-11">11:39</time></td><td class="c-id"><b>878188</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Sy-Hung Bach</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-11">11:51</time></td><td class="c-id"><b>914292</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Ngoc-Thanh Nguyen</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S05" data-search="s05 ai in business, education &amp; society – i 349557 machine learning-based predictive analytics framework for business process management  625315 ai-powered end-to-end utility management system for customer experience enhancement, leak detection, and payment integration  370442 leveraging ai-powered sentiment analysis for consumer perception, brand positioning, and customer loyalty in fmcg  070467 predictive modeling of investment behaviour in women entrepreneurs using behavioral analytics  178367 reimagining talent acquisition and retention strategies for a resilient hospitality workforce in tamil nadu ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S05</span><span class="room ">Online Room 4</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-11">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-11">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>AI in Business, Education &amp; Society – I</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-11">11:15</time></td><td class="c-id"><b>349557</b></td><td class="c-title">Machine Learning-Based Predictive Analytics Framework for Business Process Management</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-11">11:27</time></td><td class="c-id"><b>625315</b></td><td class="c-title">AI-Powered End-to-End Utility Management System for Customer Experience Enhancement, Leak Detection, and Payment Integration</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-11">11:39</time></td><td class="c-id"><b>370442</b></td><td class="c-title">Leveraging AI-Powered Sentiment Analysis for Consumer Perception, Brand Positioning, and Customer Loyalty in FMCG</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-11">11:51</time></td><td class="c-id"><b>070467</b></td><td class="c-title">Predictive Modeling of Investment Behaviour in Women Entrepreneurs Using Behavioral Analytics</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-11">12:03</time></td><td class="c-id"><b>178367</b></td><td class="c-title">Reimagining Talent Acquisition and Retention Strategies for a Resilient Hospitality Workforce in Tamil Nadu</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article></div><h3 class="slot-h">Technical Sessions · <time data-t="12:30" data-d="2026-12-11">12:30</time> – <time data-t="13:30" data-d="2026-12-11">13:30</time> NPT</h3><div class="ses-grid">
+<article class="ses" id="S06" data-search="s06 software engineering, agentic ai &amp; blockchain – ii 692972 insightflow agentic ai analytics platform  930440 taskflow agentic team management  285502 ai unified academic management  368691 ai-powered crm with rag  248164 freelancechain decentralized marketplace ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S06</span><span class="room ">Online Room 1</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-11">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-11">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Software Engineering, Agentic AI &amp; Blockchain – II</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-11">12:30</time></td><td class="c-id"><b>692972</b></td><td class="c-title">InsightFlow agentic AI analytics platform</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-11">12:42</time></td><td class="c-id"><b>930440</b></td><td class="c-title">TaskFlow agentic team management</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-11">12:54</time></td><td class="c-id"><b>285502</b></td><td class="c-title">AI unified academic management</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-11">13:06</time></td><td class="c-id"><b>368691</b></td><td class="c-title">AI-powered CRM with RAG</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-11">13:18</time></td><td class="c-id"><b>248164</b></td><td class="c-title">FreeLanceChain decentralized marketplace</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S07" data-search="s07 applied ai, nlp &amp; data analytics – ii 647119 nichematch hyper-local influencer discovery platform  785579 creatoriq youtube analytics  418132 real-time personalized news recommendation ch. radhika 507002 urban geospatial heat intelligence system  424995 sustainable event planning and waste prediction ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S07</span><span class="room ">Online Room 2</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-11">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-11">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Applied AI, NLP &amp; Data Analytics – II</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-11">12:30</time></td><td class="c-id"><b>647119</b></td><td class="c-title">NicheMatch hyper-local influencer discovery platform</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-11">12:42</time></td><td class="c-id"><b>785579</b></td><td class="c-title">CreatorIQ YouTube analytics</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-11">12:54</time></td><td class="c-id"><b>418132</b></td><td class="c-title">Real-time personalized news recommendation</td><td class="c-au"><span class="au">Ch. Radhika</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-11">13:06</time></td><td class="c-id"><b>507002</b></td><td class="c-title">Urban geospatial heat intelligence system</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-11">13:18</time></td><td class="c-id"><b>424995</b></td><td class="c-title">Sustainable event planning and waste prediction</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S08" data-search="s08 computing, communication &amp; intelligent sensing – ii 455956  hong minh ngoc tran 516826  duy vu le 992362  duy vu le 241120  anazel p. gamilla 967365  louise gwendolyn hidalgo">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S08</span><span class="room ">Online Room 3</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-11">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-11">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – II</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-11">12:30</time></td><td class="c-id"><b>455956</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Hong Minh Ngoc Tran</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-11">12:42</time></td><td class="c-id"><b>516826</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Duy Vu Le</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-11">12:54</time></td><td class="c-id"><b>992362</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Duy Vu Le</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-11">13:06</time></td><td class="c-id"><b>241120</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Anazel P. Gamilla</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-11">13:18</time></td><td class="c-id"><b>967365</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Louise Gwendolyn Hidalgo</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S09" data-search="s09 ai in business, education &amp; society – ii 178366 from scrolls to shopping carts: a comparative analysis of social media-driven fashion apparel purchases among gen y and gen z  349683 from scrolls to shopping carts: a comparative analysis of social media-driven fashion apparel purchases among gen y and gen z  542592 natural language processing techniques for semantic analysis and proficiency evaluation in english language education systems  awaited an ai-driven linguistic analysis framework for english language structure and usage patterns  372228 emotion-aware agentic ai framework for personalized human–ai interaction and adaptive emotional support ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S09</span><span class="room ">Online Room 4</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-11">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-11">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>AI in Business, Education &amp; Society – II</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-11">12:30</time></td><td class="c-id"><b>178366</b></td><td class="c-title">From Scrolls to Shopping Carts: A Comparative Analysis of Social Media-Driven Fashion Apparel Purchases among Gen Y and Gen Z</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-11">12:42</time></td><td class="c-id"><b>349683</b></td><td class="c-title">From Scrolls to Shopping Carts: A Comparative Analysis of Social Media-Driven Fashion Apparel Purchases among Gen Y and Gen Z</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-11">12:54</time></td><td class="c-id"><b>542592</b></td><td class="c-title">Natural language processing techniques for semantic analysis and proficiency evaluation in English language education systems</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-11">13:06</time></td><td class="c-id"><b>Awaited</b></td><td class="c-title">An AI-Driven Linguistic Analysis Framework for English Language Structure and Usage Patterns</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-11">13:18</time></td><td class="c-id"><b>372228</b></td><td class="c-title">Emotion-Aware Agentic AI Framework for Personalized Human–AI Interaction and Adaptive Emotional Support</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article></div><h3 class="slot-h">Technical Sessions · <time data-t="14:15" data-d="2026-12-11">14:15</time> – <time data-t="15:15" data-d="2026-12-11">15:15</time> NPT</h3><div class="ses-grid">
+<article class="ses" id="S10" data-search="s10 computer vision &amp; human-centric computing 604462 elixa emotion recognition platform  669372 virtual class monitor student engagement detection  466387 ai mobile fitness assistant  240403 visionmate ai assistant for the visually impaired  227825 architecture design of location-aware mobile application for tourist assistance ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S10</span><span class="room ">Online Room 1</span></div>
+    <div class="ses-time"><time data-t="14:15" data-d="2026-12-11">14:15</time><span class="dash">–</span><time data-t="15:15" data-d="2026-12-11">15:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computer Vision &amp; Human-Centric Computing</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="14:15" data-d="2026-12-11">14:15</time></td><td class="c-id"><b>604462</b></td><td class="c-title">Elixa emotion recognition platform</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="14:27" data-d="2026-12-11">14:27</time></td><td class="c-id"><b>669372</b></td><td class="c-title">Virtual Class Monitor student engagement detection</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="14:39" data-d="2026-12-11">14:39</time></td><td class="c-id"><b>466387</b></td><td class="c-title">AI mobile fitness assistant</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="14:51" data-d="2026-12-11">14:51</time></td><td class="c-id"><b>240403</b></td><td class="c-title">VisionMate AI assistant for the visually impaired</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="15:03" data-d="2026-12-11">15:03</time></td><td class="c-id"><b>227825</b></td><td class="c-title">Architecture Design of Location-Aware Mobile Application for Tourist Assistance</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S11" data-search="s11 iot, wearables &amp; intelligent systems 322566 smart accident detection and alert (adxl335 iot)  701171 remote patient health surveillance system (iot, esp32)  669594 deploying hybrid machine learning and hmm for wearable edge-based nursing activity recognition  598397 development of a real-time human activity recognition system on wearable devices using inertial sensors and deep learning  549854 interpretable multi-agent learning for early lane change prediction in autonomous driving ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S11</span><span class="room ">Online Room 2</span></div>
+    <div class="ses-time"><time data-t="14:15" data-d="2026-12-11">14:15</time><span class="dash">–</span><time data-t="15:15" data-d="2026-12-11">15:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>IoT, Wearables &amp; Intelligent Systems</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="14:15" data-d="2026-12-11">14:15</time></td><td class="c-id"><b>322566</b></td><td class="c-title">Smart accident detection and alert (ADXL335 IoT)</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="14:27" data-d="2026-12-11">14:27</time></td><td class="c-id"><b>701171</b></td><td class="c-title">Remote Patient Health Surveillance System (IoT, ESP32)</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="14:39" data-d="2026-12-11">14:39</time></td><td class="c-id"><b>669594</b></td><td class="c-title">Deploying Hybrid Machine Learning and HMM for Wearable Edge-Based Nursing Activity Recognition</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="14:51" data-d="2026-12-11">14:51</time></td><td class="c-id"><b>598397</b></td><td class="c-title">Development of a Real-Time Human Activity Recognition System on Wearable Devices Using Inertial Sensors and Deep Learning</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="15:03" data-d="2026-12-11">15:03</time></td><td class="c-id"><b>549854</b></td><td class="c-title">Interpretable Multi-Agent Learning for Early Lane Change Prediction in Autonomous Driving</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S12" data-search="s12 medical image analysis &amp; clinical ai – i 101723 hybrid stylegan2 swin transformer for lung cancer detection and severity grading  555003 lung cancer severity classification and segmentation using graph-transformer gan-explainable ai  353305 resnet50 deep feature fusion and vision transformer for multiclass cervical colposcopy image classification  648522 comprehensive analysis of deep learning methodologies for liver tumor-lesion classification and segmentation  801383 multimodal cnn with u-net-resnet segmentation and clinical feature fusion for benign–malignant liver tumor classification ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S12</span><span class="room ">Online Room 3</span></div>
+    <div class="ses-time"><time data-t="14:15" data-d="2026-12-11">14:15</time><span class="dash">–</span><time data-t="15:15" data-d="2026-12-11">15:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Medical Image Analysis &amp; Clinical AI – I</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="14:15" data-d="2026-12-11">14:15</time></td><td class="c-id"><b>101723</b></td><td class="c-title">Hybrid StyleGAN2 Swin Transformer for Lung Cancer Detection and Severity Grading</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="14:27" data-d="2026-12-11">14:27</time></td><td class="c-id"><b>555003</b></td><td class="c-title">Lung Cancer Severity Classification and Segmentation Using Graph-Transformer GAN-Explainable AI</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="14:39" data-d="2026-12-11">14:39</time></td><td class="c-id"><b>353305</b></td><td class="c-title">ResNet50 Deep Feature Fusion and Vision Transformer for Multiclass Cervical Colposcopy Image Classification</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="14:51" data-d="2026-12-11">14:51</time></td><td class="c-id"><b>648522</b></td><td class="c-title">Comprehensive Analysis of Deep Learning Methodologies for Liver Tumor-Lesion Classification and Segmentation</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="15:03" data-d="2026-12-11">15:03</time></td><td class="c-id"><b>801383</b></td><td class="c-title">Multimodal CNN with U-Net-ResNet Segmentation and Clinical Feature Fusion for Benign–Malignant Liver Tumor Classification</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article></div>
+</section>
+<section class="day" id="day2">
+  <div class="day-head">
+    <div class="day-num">Day 2</div>
+    <div><h2>Saturday, 12 December 2026</h2><p>11 technical sessions · 53 papers</p></div>
+  </div>
+  
+  <div class="plen-card">
+    <div class="pc-time"><time data-t="09:45" data-d="2026-12-12">09:45</time><span class="dash">–</span><time data-t="11:00" data-d="2026-12-12">11:00</time> <span class="zone">NPT</span></div>
+    <div class="pc-body"><h4>Keynote Address II</h4><p>Speaker and talk title to be announced</p><p class="pc-note">Conference hall, Kathmandu, and online for all participants. <span class="join off" title="The link will be published here before the session">Link to be published</span></p></div>
+  </div>
+  <h3 class="slot-h">Technical Sessions · <time data-t="11:15" data-d="2026-12-12">11:15</time> – <time data-t="12:15" data-d="2026-12-12">12:15</time> NPT</h3><div class="ses-grid">
+<article class="ses" id="S13" data-search="s13 ai for mental health, neurogenetics &amp; legal psychology – i 696483 ai-assisted neurocognitive resilience and legal framework analysis for mental healthcare in india under the mental healthcare act, 2017  662167 ai-based analysis of neurogenetic stress predispositions and social group dynamics  661949 explainable ai-based weighted stress correlation index integrating fkbp5 epigenetics for workplace mental health assessment  689183 ai-driven neurogenetic and cognitive personality assessment for women-centric hr policies and workplace health in legal psychology  477085 ai-driven canco-neurogenetic allostatic scale for mapping baseline stress genotypes to dynamic hormonal loads ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S13</span><span class="room ">Online Room 1</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-12">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-12">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>AI for Mental Health, Neurogenetics &amp; Legal Psychology – I</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-12">11:15</time></td><td class="c-id"><b>696483</b></td><td class="c-title">AI-Assisted Neurocognitive Resilience and Legal Framework Analysis for Mental Healthcare in India Under the Mental Healthcare Act, 2017</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-12">11:27</time></td><td class="c-id"><b>662167</b></td><td class="c-title">AI-Based Analysis of Neurogenetic Stress Predispositions and Social Group Dynamics</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-12">11:39</time></td><td class="c-id"><b>661949</b></td><td class="c-title">Explainable AI-Based Weighted Stress Correlation Index Integrating FKBP5 Epigenetics for Workplace Mental Health Assessment</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-12">11:51</time></td><td class="c-id"><b>689183</b></td><td class="c-title">AI-Driven Neurogenetic and Cognitive Personality Assessment for Women-Centric HR Policies and Workplace Health in Legal Psychology</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-12">12:03</time></td><td class="c-id"><b>477085</b></td><td class="c-title">AI-Driven CANCO-Neurogenetic Allostatic Scale for Mapping Baseline Stress Genotypes to Dynamic Hormonal Loads</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S14" data-search="s14 biomedical signal processing &amp; healthcare ai – i 098497 cnn-bigru-attention framework for automatic ocular artifact detection in multichannel eeg  105133 attention-assisted cnn-bilstm model for reliable eeg-based truth and deception recognition  140460 a multi-scale cnn–bilstm with temporal attention framework for eeg-based lie detection  330359 multi-scale feature learning using wavelet and transformer-based u-net for emotion recognition  123138 svde-net: a self-validation decision engine for trustworthy multimodal cardiac ai using bayesian uncertainty quantification ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S14</span><span class="room ">Online Room 2</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-12">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-12">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Biomedical Signal Processing &amp; Healthcare AI – I</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-12">11:15</time></td><td class="c-id"><b>098497</b></td><td class="c-title">CNN-BiGRU-Attention Framework for Automatic Ocular Artifact Detection in Multichannel EEG</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-12">11:27</time></td><td class="c-id"><b>105133</b></td><td class="c-title">Attention-Assisted CNN-BiLSTM Model for Reliable EEG-Based Truth and Deception Recognition</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-12">11:39</time></td><td class="c-id"><b>140460</b></td><td class="c-title">A Multi-Scale CNN–BiLSTM with Temporal Attention Framework for EEG-Based Lie Detection</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-12">11:51</time></td><td class="c-id"><b>330359</b></td><td class="c-title">Multi-Scale Feature Learning Using Wavelet and Transformer-Based U-Net for Emotion Recognition</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-12">12:03</time></td><td class="c-id"><b>123138</b></td><td class="c-title">SVDE-Net: A Self-Validation Decision Engine for Trustworthy Multimodal Cardiac AI Using Bayesian Uncertainty Quantification</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S15" data-search="s15 computing, communication &amp; intelligent sensing – iii 038285  gowri manogari s. 780009  gowri manogari s. 886630  gowri manogari s. 714104  gowri manogari s.">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S15</span><span class="room ">Online Room 3</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-12">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-12">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – III</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-12">11:15</time></td><td class="c-id"><b>038285</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Gowri Manogari S.</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-12">11:27</time></td><td class="c-id"><b>780009</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Gowri Manogari S.</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-12">11:39</time></td><td class="c-id"><b>886630</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Gowri Manogari S.</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-12">11:51</time></td><td class="c-id"><b>714104</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Gowri Manogari S.</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S16" data-search="s16 robotics, autonomous &amp; sensing systems 435471 trustworthy multimodal embodied ai for adaptive human–robot collaboration using vision–language–action (vla) models and digital twins  974676 autonomous urban traffic optimization using multi-agent reinforcement learning  046835 lower-limb spatio-temporal attention for gait recognition under partial-body observation  775394 energy-efficient multimodal data fusion with lightweight edge ai for sustainable precision agriculture  337257 smart hygiene monitoring using sensor fusion ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S16</span><span class="room ">Online Room 4</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-12">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-12">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Robotics, Autonomous &amp; Sensing Systems</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-12">11:15</time></td><td class="c-id"><b>435471</b></td><td class="c-title">Trustworthy Multimodal Embodied AI for Adaptive Human–Robot Collaboration Using Vision–Language–Action (VLA) Models and Digital Twins</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-12">11:27</time></td><td class="c-id"><b>974676</b></td><td class="c-title">Autonomous Urban Traffic Optimization Using Multi-Agent Reinforcement Learning</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-12">11:39</time></td><td class="c-id"><b>046835</b></td><td class="c-title">Lower-Limb Spatio-Temporal Attention for Gait Recognition Under Partial-Body Observation</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-12">11:51</time></td><td class="c-id"><b>775394</b></td><td class="c-title">Energy-Efficient Multimodal Data Fusion with Lightweight Edge AI for Sustainable Precision Agriculture</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-12">12:03</time></td><td class="c-id"><b>337257</b></td><td class="c-title">Smart Hygiene Monitoring using Sensor Fusion</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article></div><h3 class="slot-h">Technical Sessions · <time data-t="12:30" data-d="2026-12-12">12:30</time> – <time data-t="13:30" data-d="2026-12-12">13:30</time> NPT</h3><div class="ses-grid">
+<article class="ses" id="S17" data-search="s17 ai for mental health, neurogenetics &amp; legal psychology – ii 852955 ai-assisted analysis of dharmashastra, legal psychology, and administrative efficiency in global workforce management  694061 machine learning-based analysis of slc6a4, comt, maoa, and other genetic markers for psychogenetic stress assessment  947293 ai-enhanced stress adaptability assessment using neurogenetic mapping and dharmashastra-based psychometrics  324779 ai-enhanced neuro-ayurgenetic framework for mental healthcare regulation and ethical compliance in india ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S17</span><span class="room ">Online Room 1</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-12">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-12">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>AI for Mental Health, Neurogenetics &amp; Legal Psychology – II</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-12">12:30</time></td><td class="c-id"><b>852955</b></td><td class="c-title">AI-Assisted Analysis of Dharmashastra, Legal Psychology, and Administrative Efficiency in Global Workforce Management</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-12">12:42</time></td><td class="c-id"><b>694061</b></td><td class="c-title">Machine Learning-Based Analysis of SLC6A4, COMT, MAOA, and Other Genetic Markers for Psychogenetic Stress Assessment</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-12">12:54</time></td><td class="c-id"><b>947293</b></td><td class="c-title">AI-Enhanced Stress Adaptability Assessment Using Neurogenetic Mapping and Dharmashastra-Based Psychometrics</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-12">13:06</time></td><td class="c-id"><b>324779</b></td><td class="c-title">AI-Enhanced Neuro-Ayurgenetic Framework for Mental Healthcare Regulation and Ethical Compliance in India</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S18" data-search="s18 biomedical signal processing &amp; healthcare ai – ii 669836 multimodal cardiovascular risk prediction using attention-based fusion of ecg signals, coronary angiography, and clinical features  171790 a training-free einthoven repair restores a federated 12-lead ecg classifier when a limb lead is missing  226589 federated and explainable uncertainty-aware learning for multi-hospital clinical decision support  278844 a hybrid stacked ensemble under uncertainty-aware governance deployment risk scoring for clinical machine learning  721529 health bridge-b12 vitamin deficiency assistant ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S18</span><span class="room ">Online Room 2</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-12">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-12">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Biomedical Signal Processing &amp; Healthcare AI – II</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-12">12:30</time></td><td class="c-id"><b>669836</b></td><td class="c-title">Multimodal Cardiovascular Risk Prediction Using Attention-Based Fusion of ECG Signals, Coronary Angiography, and Clinical Features</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-12">12:42</time></td><td class="c-id"><b>171790</b></td><td class="c-title">A Training-Free Einthoven Repair Restores a Federated 12-Lead ECG Classifier When a Limb Lead is Missing</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-12">12:54</time></td><td class="c-id"><b>226589</b></td><td class="c-title">Federated and Explainable Uncertainty-Aware Learning for Multi-Hospital Clinical Decision Support</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-12">13:06</time></td><td class="c-id"><b>278844</b></td><td class="c-title">A Hybrid Stacked Ensemble under Uncertainty-Aware Governance Deployment Risk Scoring for Clinical Machine Learning</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-12">13:18</time></td><td class="c-id"><b>721529</b></td><td class="c-title">Health Bridge-B12 vitamin deficiency assistant</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S19" data-search="s19 computing, communication &amp; intelligent sensing – iv 381524  dr. s. thangamayan 820513  dr. s. thangamayan 568083  r. c. jeni gracia 754779  mrs. r. c. jeni gracia 081347  dr. r. premalatha">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S19</span><span class="room ">Online Room 3</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-12">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-12">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – IV</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-12">12:30</time></td><td class="c-id"><b>381524</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Dr. S. Thangamayan</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-12">12:42</time></td><td class="c-id"><b>820513</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Dr. S. Thangamayan</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-12">12:54</time></td><td class="c-id"><b>568083</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">R. C. Jeni Gracia</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-12">13:06</time></td><td class="c-id"><b>754779</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Mrs. R. C. Jeni Gracia</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-12">13:18</time></td><td class="c-id"><b>081347</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Dr. R. Premalatha</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S20" data-search="s20 distributed systems, networks &amp; industrial ai 074286 ai driven deterministic conflict resolution in event driven integration architectures  638663 a cross-platform ai observability framework for measuring cost, energy, reliability, and security per secure successful ai task  199565 deep learning enabled root cause isolation with multi protocol fault injection in heterogeneous vehicle networks  488400 ai-enhanced performance assessment of iridium-based alternative pnt for maritime operations under gnss-denied conditions using transformer models  222086 structural integrity assessment of welded metallic pipeline systems in oil and gas facilities using hydrostatic, pneumatic, and nitrogen leak testing methods ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S20</span><span class="room ">Online Room 4</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-12">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-12">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Distributed Systems, Networks &amp; Industrial AI</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-12">12:30</time></td><td class="c-id"><b>074286</b></td><td class="c-title">AI Driven Deterministic Conflict Resolution in Event Driven Integration Architectures</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-12">12:42</time></td><td class="c-id"><b>638663</b></td><td class="c-title">A Cross-Platform AI Observability Framework for Measuring Cost, Energy, Reliability, and Security per Secure Successful AI Task</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-12">12:54</time></td><td class="c-id"><b>199565</b></td><td class="c-title">Deep Learning Enabled Root Cause Isolation with Multi Protocol Fault Injection in Heterogeneous Vehicle Networks</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-12">13:06</time></td><td class="c-id"><b>488400</b></td><td class="c-title">AI-Enhanced Performance Assessment of Iridium-Based Alternative PNT for Maritime Operations Under GNSS-Denied Conditions Using Transformer Models</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-12">13:18</time></td><td class="c-id"><b>222086</b></td><td class="c-title">Structural Integrity Assessment of Welded Metallic Pipeline Systems in Oil and Gas Facilities Using Hydrostatic, Pneumatic, and Nitrogen Leak Testing Methods</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article></div><h3 class="slot-h">Technical Sessions · <time data-t="14:15" data-d="2026-12-12">14:15</time> – <time data-t="15:15" data-d="2026-12-12">15:15</time> NPT</h3><div class="ses-grid">
+<article class="ses" id="S21" data-search="s21 networking, cybersecurity &amp; privacy – i 628150 making privileged access controls testable: mapping pam control objectives to machine collectable audit evidence  506884 service level objectives and quantified blast radius for privileged access and identity infrastructure  477547 an ai deployable architecture for voice-clone impersonation detection with explainable risk scoring and tamper-evident auditing  431884 netsentinel arp spoofing defense  541221 secure qr system for android applications ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S21</span><span class="room ">Online Room 1</span></div>
+    <div class="ses-time"><time data-t="14:15" data-d="2026-12-12">14:15</time><span class="dash">–</span><time data-t="15:15" data-d="2026-12-12">15:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Networking, Cybersecurity &amp; Privacy – I</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="14:15" data-d="2026-12-12">14:15</time></td><td class="c-id"><b>628150</b></td><td class="c-title">Making Privileged Access Controls Testable: Mapping PAM Control Objectives to Machine Collectable Audit Evidence</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="14:27" data-d="2026-12-12">14:27</time></td><td class="c-id"><b>506884</b></td><td class="c-title">Service Level Objectives and Quantified Blast Radius for Privileged Access and Identity Infrastructure</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="14:39" data-d="2026-12-12">14:39</time></td><td class="c-id"><b>477547</b></td><td class="c-title">An AI Deployable Architecture for Voice-Clone Impersonation Detection with Explainable Risk Scoring and Tamper-Evident Auditing</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="14:51" data-d="2026-12-12">14:51</time></td><td class="c-id"><b>431884</b></td><td class="c-title">NetSentinel ARP spoofing defense</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="15:03" data-d="2026-12-12">15:03</time></td><td class="c-id"><b>541221</b></td><td class="c-title">Secure QR system for Android applications</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S22" data-search="s22 computing, communication &amp; intelligent sensing – v 894017  sandeep kumar 974382  sandeep kumar 894788  sandeep kumar 011828  uvesh sipai 789285  om prakash suthar">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S22</span><span class="room ">Online Room 2</span></div>
+    <div class="ses-time"><time data-t="14:15" data-d="2026-12-12">14:15</time><span class="dash">–</span><time data-t="15:15" data-d="2026-12-12">15:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – V</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="14:15" data-d="2026-12-12">14:15</time></td><td class="c-id"><b>894017</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Sandeep Kumar</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="14:27" data-d="2026-12-12">14:27</time></td><td class="c-id"><b>974382</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Sandeep Kumar</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="14:39" data-d="2026-12-12">14:39</time></td><td class="c-id"><b>894788</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Sandeep Kumar</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="14:51" data-d="2026-12-12">14:51</time></td><td class="c-id"><b>011828</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Uvesh Sipai</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="15:03" data-d="2026-12-12">15:03</time></td><td class="c-id"><b>789285</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Om Prakash Suthar</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S23" data-search="s23 computing, communication &amp; intelligent sensing – vi 242976  leela santosh varma k 743765  leela santosh varma k 396224  amarawadhi sri lakshmi 426077  bapanapalli praneeta 223312  dr. v. c. bharathi">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S23</span><span class="room ">Online Room 3</span></div>
+    <div class="ses-time"><time data-t="14:15" data-d="2026-12-12">14:15</time><span class="dash">–</span><time data-t="15:15" data-d="2026-12-12">15:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – VI</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="14:15" data-d="2026-12-12">14:15</time></td><td class="c-id"><b>242976</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Leela Santosh Varma K</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="14:27" data-d="2026-12-12">14:27</time></td><td class="c-id"><b>743765</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Leela Santosh Varma K</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="14:39" data-d="2026-12-12">14:39</time></td><td class="c-id"><b>396224</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Amarawadhi Sri Lakshmi</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="14:51" data-d="2026-12-12">14:51</time></td><td class="c-id"><b>426077</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Bapanapalli Praneeta</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="15:03" data-d="2026-12-12">15:03</time></td><td class="c-id"><b>223312</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Dr. V. C. Bharathi</span></td></tr></tbody>
+  </table></div>
+</article></div>
+</section>
+<section class="day" id="day3">
+  <div class="day-head">
+    <div class="day-num">Day 3</div>
+    <div><h2>Sunday, 13 December 2026</h2><p>6 technical sessions · 30 papers</p></div>
+  </div>
+  
+  <div class="plen-card">
+    <div class="pc-time"><time data-t="09:45" data-d="2026-12-13">09:45</time><span class="dash">–</span><time data-t="11:00" data-d="2026-12-13">11:00</time> <span class="zone">NPT</span></div>
+    <div class="pc-body"><h4>Keynote Address III</h4><p>Speaker and talk title to be announced</p><p class="pc-note">Conference hall, Kathmandu, and online for all participants. <span class="join off" title="The link will be published here before the session">Link to be published</span></p></div>
+  </div>
+  <div class="plen-card">
+    <div class="pc-time"><time data-t="13:45" data-d="2026-12-13">13:45</time><span class="dash">–</span><time data-t="14:30" data-d="2026-12-13">14:30</time> <span class="zone">NPT</span></div>
+    <div class="pc-body"><h4>Valedictory Session</h4><p>Conference report · Best Paper Awards · Vote of thanks</p><p class="pc-note">Conference hall, Kathmandu, and online for all participants. <span class="join off" title="The link will be published here before the session">Link to be published</span></p></div>
+  </div>
+  <h3 class="slot-h">Technical Sessions · <time data-t="11:15" data-d="2026-12-13">11:15</time> – <time data-t="12:15" data-d="2026-12-13">12:15</time> NPT</h3><div class="ses-grid">
+<article class="ses" id="S24" data-search="s24 networking, cybersecurity &amp; privacy – ii 542618 wisentry wi-fi security monitor (raspberry pi zero)  765253 ai-powered mobile phishing detection app  858447 truapp ai-assisted android security trust advisor  837986 temporal network monitoring with spectrum-reduced laplacian features  326451 review of ai-based cross-layer optimization for energy-aware wsns ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S24</span><span class="room ">Online Room 1</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-13">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-13">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Networking, Cybersecurity &amp; Privacy – II</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-13">11:15</time></td><td class="c-id"><b>542618</b></td><td class="c-title">WiSentry Wi-Fi security monitor (Raspberry Pi Zero)</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-13">11:27</time></td><td class="c-id"><b>765253</b></td><td class="c-title">AI-powered mobile phishing detection app</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-13">11:39</time></td><td class="c-id"><b>858447</b></td><td class="c-title">TruApp AI-assisted Android security trust advisor</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-13">11:51</time></td><td class="c-id"><b>837986</b></td><td class="c-title">Temporal Network Monitoring with Spectrum-Reduced Laplacian Features</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-13">12:03</time></td><td class="c-id"><b>326451</b></td><td class="c-title">Review of AI-based cross-layer optimization for energy-aware WSNs</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S25" data-search="s25 computing, communication &amp; intelligent sensing – vii 327165  sowmya burgula 547468  sowmya burgula 110281  navya koochana 196188  c. v. lakshmi narayana 952859  d veeraswamy">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S25</span><span class="room ">Online Room 2</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-13">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-13">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – VII</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-13">11:15</time></td><td class="c-id"><b>327165</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Sowmya Burgula</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-13">11:27</time></td><td class="c-id"><b>547468</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Sowmya Burgula</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-13">11:39</time></td><td class="c-id"><b>110281</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Navya Koochana</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-13">11:51</time></td><td class="c-id"><b>196188</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">C. V. Lakshmi Narayana</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-13">12:03</time></td><td class="c-id"><b>952859</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">D Veeraswamy</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S26" data-search="s26 computing, communication &amp; intelligent sensing – viii 694493  b. venkataramanaiah 073150  samiksha s 247791  jeyasakthi p 720603  dr. p. selvaperumal 912411  minesh vohra">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S26</span><span class="room ">Online Room 3</span></div>
+    <div class="ses-time"><time data-t="11:15" data-d="2026-12-13">11:15</time><span class="dash">–</span><time data-t="12:15" data-d="2026-12-13">12:15</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – VIII</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="11:15" data-d="2026-12-13">11:15</time></td><td class="c-id"><b>694493</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">B. Venkataramanaiah</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="11:27" data-d="2026-12-13">11:27</time></td><td class="c-id"><b>073150</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Samiksha S</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="11:39" data-d="2026-12-13">11:39</time></td><td class="c-id"><b>247791</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Jeyasakthi P</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="11:51" data-d="2026-12-13">11:51</time></td><td class="c-id"><b>720603</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Dr. P. Selvaperumal</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="12:03" data-d="2026-12-13">12:03</time></td><td class="c-id"><b>912411</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Minesh Vohra</span></td></tr></tbody>
+  </table></div>
+</article></div><h3 class="slot-h">Technical Sessions · <time data-t="12:30" data-d="2026-12-13">12:30</time> – <time data-t="13:30" data-d="2026-12-13">13:30</time> NPT</h3><div class="ses-grid">
+<article class="ses" id="S27" data-search="s27 computing, communication &amp; intelligent sensing – ix 338561  cristian rey c. seco 613755  dinesh bhusal 969850  saugat kafle 412162  trupti kodgire kushal kolhe sairaj jamkar chirag khobragade swaraj kolhe 753103  daksh mehta">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S27</span><span class="room ">Online Room 1</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-13">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-13">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – IX</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-13">12:30</time></td><td class="c-id"><b>338561</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Cristian Rey C. Seco</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-13">12:42</time></td><td class="c-id"><b>613755</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Dinesh Bhusal</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-13">12:54</time></td><td class="c-id"><b>969850</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Saugat Kafle</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-13">13:06</time></td><td class="c-id"><b>412162</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Trupti Kodgire, Kushal Kolhe, Sairaj Jamkar, Chirag Khobragade, Swaraj Kolhe</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-13">13:18</time></td><td class="c-id"><b>753103</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Daksh Mehta</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S28" data-search="s28 computing, communication &amp; intelligent sensing – x 081310  gruhesh sri sai karthik kurra 066981  firoz khan 329118  jeevan kaphle 417208   417405  ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S28</span><span class="room ">Online Room 2</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-13">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-13">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Computing, Communication &amp; Intelligent Sensing – X</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-13">12:30</time></td><td class="c-id"><b>081310</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Gruhesh Sri Sai Karthik Kurra</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-13">12:42</time></td><td class="c-id"><b>066981</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Firoz Khan</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-13">12:54</time></td><td class="c-id"><b>329118</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au">Jeevan Kaphle</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-13">13:06</time></td><td class="c-id"><b>417208</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-13">13:18</time></td><td class="c-id"><b>417405</b></td><td class="c-title"><span class="muted">Title as per camera-ready paper</span></td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article>
+<article class="ses" id="S29" data-search="s29 medical image analysis &amp; clinical ai – ii 351057 attention-enhanced u-net for multi-lesion segmentation in diabetic retinopathy fundus images  952663 multiclass gastrointestinal endoscopy image classification using a multi-scale efficientnet-vision transformer  883724 evaluating grad-cam-shap-lime consensus for multiclass gastrointestinal endoscopy image classification  546703 rule-constrained reinforcement learning for multiclass gastrointestinal decision support  497438 explainable multimodal deep learning for patient-specific impairment risk stratification in cervical spondylosis ">
+  <header class="ses-top">
+    <div class="ses-id"><span class="sid">S29</span><span class="room ">Online Room 3</span></div>
+    <div class="ses-time"><time data-t="12:30" data-d="2026-12-13">12:30</time><span class="dash">–</span><time data-t="13:30" data-d="2026-12-13">13:30</time><span class="zone">NPT</span></div>
+  </header>
+  <h4>Medical Image Analysis &amp; Clinical AI – II</h4>
+  <div class="ses-meta">
+    <div><span class="lbl">Session Chair</span><span class="tba">To be announced</span></div>
+    <div><span class="lbl">Session Co-Chair &amp; Host</span><span class="tba">To be announced</span></div>
+    <div class="jl"><span class="lbl">Joining link</span><span class="join off" title="The link will be published here before the session">Link to be published</span></div>
+  </div>
+  <div class="tbl-wrap"><table class="papers">
+    <thead><tr><th class="c-no">#</th><th class="c-t">Time (NPT)</th><th class="c-id">Paper ID</th><th>Paper title</th><th>Presenting / registered author(s)</th></tr></thead>
+    <tbody><tr><td class="c-no">1</td><td class="c-t"><time data-t="12:30" data-d="2026-12-13">12:30</time></td><td class="c-id"><b>351057</b></td><td class="c-title">Attention-Enhanced U-Net for Multi-Lesion Segmentation in Diabetic Retinopathy Fundus Images</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">2</td><td class="c-t"><time data-t="12:42" data-d="2026-12-13">12:42</time></td><td class="c-id"><b>952663</b></td><td class="c-title">Multiclass Gastrointestinal Endoscopy Image Classification Using a Multi-Scale EfficientNet-Vision Transformer</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">3</td><td class="c-t"><time data-t="12:54" data-d="2026-12-13">12:54</time></td><td class="c-id"><b>883724</b></td><td class="c-title">Evaluating Grad-CAM-SHAP-LIME Consensus for Multiclass Gastrointestinal Endoscopy Image Classification</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">4</td><td class="c-t"><time data-t="13:06" data-d="2026-12-13">13:06</time></td><td class="c-id"><b>546703</b></td><td class="c-title">Rule-Constrained Reinforcement Learning for Multiclass Gastrointestinal Decision Support</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr><tr><td class="c-no">5</td><td class="c-t"><time data-t="13:18" data-d="2026-12-13">13:18</time></td><td class="c-id"><b>497438</b></td><td class="c-title">Explainable Multimodal Deep Learning for Patient-Specific Impairment Risk Stratification in Cervical Spondylosis</td><td class="c-au"><span class="au muted">Authors as per camera-ready paper</span></td></tr></tbody>
+  </table></div>
+</article></div>
+</section>
+
+<section class="blk" id="authors">
+  <div class="eyebrow">Guidelines</div>
+  <h2>For presenting authors</h2>
+  <p class="lead">We kindly request all presenting authors to read the following points. They are meant to make your presentation smooth and stress-free.</p>
+  <div class="cols">
+    <div class="panel">
+      <h3>Before your session</h3>
+      <p class="ps">A little preparation makes the day easy.</p>
+      <ol>
+        <li>Please <b>find your Paper ID</b> on this page and note your session number, date and time. Kindly check the page again a day before your session, as updates will be shown here.</li>
+        <li>Please prepare <b>10–12 slides in 16:9 format</b> (PowerPoint or PDF), in English. To make this easy, kindly use the official <a href="NEPCON2026_Presentation_Template.pptx" download><b>2026 IEEE NEPCON presentation template (PPTX)</b></a>. Its first slide shows the paper title, Paper ID, session, authors and affiliations.</li>
+        <li>Please <b>test your microphone, camera, screen sharing and internet connection</b> in advance. A headset and a stable connection are recommended.</li>
+        <li>Please keep your presentation file <b>open and ready</b> on your computer, as you will share your own screen.</li>
+      </ol>
+      <h5>In-person presenters (Conference Hall, Kathmandu)</h5>
+      <ul>
+        <li>Kindly bring your slides on a USB drive and hand them to the session volunteers at least <b>15 minutes</b> before your session begins.</li>
+        <li>Kindly carry your registration confirmation for collection of the conference kit.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>On the day</h3>
+      <p class="ps">Our session chairs will be happy to guide you.</p>
+      <ol>
+        <li>Please <b>join 10 minutes before</b> your session begins, using the joining link given with your session.</li>
+        <li>Kindly <b>rename yourself</b> as <span class="namebox">PaperID – Your Name</span>, for example <span class="namebox">123456 – Anita Sharma</span>. This helps the host admit you quickly.</li>
+        <li>Each paper has <b>12 minutes: 10 minutes for the presentation and 2 minutes for questions</b>. The session chair will kindly signal at the 8-minute mark.</li>
+        <li>Please <b>keep your camera on</b> while presenting and, as a courtesy to fellow authors, stay until the end of the session.</li>
+        <li>Papers will be called in the order printed. If you are disconnected, please rejoin straight away; the chair will try to accommodate you at the end of the session if time permits.</li>
+        <li><b>E-certificates</b> will be sent by email after the conference to the registered author who presented. Certificates for co-authors are issued only where they were selected and paid for at registration.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="ieee" id="ieee">
+    <h3>IEEE policy: please read carefully</h3>
+    <ul>
+      <li>As per IEEE policy, a paper must be <b>presented at the conference by one of its authors</b> to be considered for submission to IEEE Xplore®. A paper that is not presented (a “no-show”) will not be submitted to IEEE Xplore, and no refund or claim will be admissible.</li>
+      <li>Presentations must be <b>live</b> and given by an <b>author of the paper</b>. Pre-recorded videos and presentations by persons who are not authors cannot be accepted.</li>
+      <li>Please present only in your <b>allotted session and time slot</b>. If you have a genuine difficulty with your time, please write to us by <b>5 December 2026</b>, quoting your Paper ID. We will try our best to help.</li>
+      <li>Technical failure at the author's end (audio, video or internet) during the session will be treated as absence, so we kindly request you to test everything beforehand.</li>
+      <li>All participants are requested to follow the <a href="https://www.ieee.org/about/corporate/governance/p7-8.html" target="_blank" rel="noopener">IEEE Code of Ethics</a>. Sessions may be recorded for the conference record; please do not record or circulate other authors' presentations.</li>
+      <li>Accepted, registered and presented papers are intended for submission to IEEE Xplore®, subject to the publisher's approval and IEEE quality review.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="blk" id="chairs">
+  <div class="eyebrow">Guidelines</div>
+  <h2>For session chairs</h2>
+  <p class="lead">We are deeply grateful to our session chairs for their time and expertise. Each session has two chairs, with the roles below.</p>
+  <div class="cols">
+    <div class="panel">
+      <h3>Session Chair</h3>
+      <p class="ps">Conducts the session and keeps time.</p>
+      <ul>
+        <li>Kindly join <b>15 minutes before</b> the session and introduce the session and the co-chair.</li>
+        <li>Please call the papers <b>in the printed order</b>, allowing 10 minutes for the talk and 2 minutes for questions, and signal the 8-minute mark.</li>
+        <li>Please confirm that the presenter is an <b>author of the paper</b>. Recordings and proxy presenters cannot be accepted.</li>
+        <li>An absent author's slot is not given to another paper. If time permits, the absent paper may be called again at the end.</li>
+        <li>Kindly nominate <b>one or two outstanding papers</b> for the Best Paper Award.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Session Co-Chair &amp; Host</h3>
+      <p class="ps">Manages the online room and the record.</p>
+      <ul>
+        <li>Kindly open the room <b>15 minutes early</b> and admit participants named as <span class="namebox">PaperID – Name</span>.</li>
+        <li>Please help presenters with screen sharing, audio and reconnection.</li>
+        <li>Please record attendance (<b>Present / Late / Absent</b>), the name of the presenter, and scores out of 10 for technical content, presentation, and Q&amp;A.</li>
+        <li>Kindly email the completed evaluation sheet to <a href="mailto:nepconsupport@gmail.com">nepconsupport@gmail.com</a> <b>within one hour</b> of the session, with the subject <span class="namebox">Session Sxx – Evaluation</span>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="zones">
+  <div class="eyebrow">Local times</div>
+  <h2>Session start times around the world</h2>
+  <p class="lead">The conference runs on Nepal Time. The table below shows the start of each programme block in the time zones of our participating authors. You may also use the <a href="#finder">selector above</a> to convert the whole page.</p>
+  <div style="overflow-x:auto"><table class="zt" id="zt"></table></div>
+</section>
+
+<section class="blk" id="contact">
+  <div class="eyebrow">Contact</div>
+  <h2>We are happy to help</h2>
+  <div class="contact">
+    <div class="mailcard">
+      <h3>Please write to us by email</h3>
+      <p>For any request — session change, correction of a name or title, certificate, invoice, or any other matter — kindly write to:</p>
+      <a class="big" href="mailto:nepconsupport@gmail.com?subject=Paper%20ID%20%5B______%5D%20-%20">nepconsupport@gmail.com</a>
+      <div class="tpl">Subject: Paper ID 123456 – [your request in a few words]<br>Body: Paper ID, paper title, name of the presenting author, and your request.</div>
+      <p style="margin:14px 0 0;font-size:14px">To help us respond quickly, please quote your Paper ID and reply on the same email thread. We reply to every email.</p>
+    </div>
+    <div class="notice">
+      <h3>A kind note on official communication</h3>
+      <p><b>Email is the only official mode of communication</b> for 2026 IEEE NEPCON. All requests must be sent to <b>nepconsupport@gmail.com</b>.</p>
+      <p><b>There is no official WhatsApp group</b> for the conference. Messages sent through WhatsApp, other messaging apps, or social media <b>will not be considered official</b> and cannot be acted upon.</p>
+      <p>Please also be cautious of messages from unknown numbers asking for payment or personal details on behalf of the conference.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <p><b>Organizing Committee, 2026 IEEE NEPCON</b> · International Signature Conference of IEEE Nepal Section · <a href="https://ieeenepcon.github.io/">ieeenepcon.github.io</a> · nepconsupport@gmail.com</p>
+  <p>IEEE Conference Record <a href="https://conferences.ieee.org/conferences_events/conferences/conferencedetails/71018" target="_blank" rel="noopener">#71018</a>. Accepted, registered and presented papers are intended for submission to IEEE Xplore®, subject to the publisher's approval and IEEE quality review.</p>
+  <p>Sessions, chairs and joining links may be updated; kindly check this page before your session. Draft schedule issued 29 November 2026.</p>
+  <p><b>Draft schedule:</b> the schedule available on this website on 10 December 2026 will be considered final.</p>
+  <p>IEEE, IEEE Xplore and the IEEE logo are registered trademarks of The Institute of Electrical and Electronics Engineers, Incorporated.</p>
+</div></footer>
+
+<script>
+(function(){
+  var BASE = 345; // NPT
+  var tzSel = document.getElementById('tz');
+  var times = Array.prototype.slice.call(document.querySelectorAll('time[data-t]'));
+  function conv(t, d, off){
+    var p = t.split(':'), dt = d.split('-');
+    var utc = Date.UTC(+dt[0], +dt[1]-1, +dt[2], +p[0], +p[1]) - BASE*60000;
+    if (off === 'local') { var x = new Date(utc); var ld = new Date(x.getFullYear(), x.getMonth(), x.getDate()); var bd = new Date(+dt[0], +dt[1]-1, +dt[2]);
+      return {t: ('0'+x.getHours()).slice(-2)+':'+('0'+x.getMinutes()).slice(-2), dd: Math.round((ld-bd)/864e5)}; }
+    var y = new Date(utc + off*60000);
+    var dd = Math.round((Date.UTC(y.getUTCFullYear(), y.getUTCMonth(), y.getUTCDate()) - Date.UTC(+dt[0], +dt[1]-1, +dt[2]))/864e5);
+    return {t: ('0'+y.getUTCHours()).slice(-2)+':'+('0'+y.getUTCMinutes()).slice(-2), dd: dd};
+  }
+  function label(v){ return v==='345'?'NPT':v==='local'?'Local':tzSel.options[tzSel.selectedIndex].text.split('— ')[1].split(' ')[0]; }
+  function apply(){
+    var v = tzSel.value, off = v==='local'?'local':+v;
+    times.forEach(function(el){ var r = conv(el.dataset.t, el.dataset.d, off);
+      el.innerHTML = r.t + (r.dd ? '<span class="nd">'+(r.dd>0?'+1 day':'−1 day')+'</span>' : ''); });
+    var l = label(v);
+    document.querySelectorAll('.zone').forEach(function(z){ z.textContent = l; });
+    document.querySelectorAll('.glance thead th:first-child, table.papers th.c-t').forEach(function(h){ h.textContent = 'Time (' + l + ')'; });
+    try { localStorage.setItem('nepcon-tz', v); } catch(e){}
+  }
+  try { var s = localStorage.getItem('nepcon-tz'); if (s) tzSel.value = s; } catch(e){}
+  tzSel.addEventListener('change', apply); if (tzSel.value !== '345') apply();
+
+  // local-times table
+  var blocks = [['Day 1','2026-12-11','09:45','Inaugural & Keynote I'],['Day 1','2026-12-11','11:15','Technical sessions'],['Day 1','2026-12-11','14:15','Afternoon sessions'],
+                ['Day 2','2026-12-12','09:45','Keynote II'],['Day 2','2026-12-12','11:15','Technical sessions'],['Day 2','2026-12-12','14:15','Afternoon sessions'],
+                ['Day 3','2026-12-13','09:45','Keynote III'],['Day 3','2026-12-13','11:15','Technical sessions'],['Day 3','2026-12-13','13:45','Valedictory']];
+  var zones = [['NPT',345],['IST',330],['Vietnam',420],['Philippines',480],['UK',0],['US Eastern',-300],['US Central',-360]];
+  var h = '<thead><tr><th>Programme block</th>' + zones.map(function(z){return '<th>'+z[0]+'</th>';}).join('') + '</tr></thead><tbody>';
+  blocks.forEach(function(b){ h += '<tr><td>'+b[0]+' · '+b[3]+'</td>' + zones.map(function(z,i){ var r = conv(b[2], b[1], z[1]);
+    return '<td'+(i===0?' class="base"':'')+'>'+r.t+(r.dd?' <small>('+(r.dd>0?'+1 day':'previous day')+')</small>':'')+'</td>'; }).join('') + '</tr>'; });
+  document.getElementById('zt').innerHTML = h + '</tbody>';
+
+  // search
+  var q = document.getElementById('q'), hits = document.getElementById('hits');
+  var ses = Array.prototype.slice.call(document.querySelectorAll('article.ses'));
+  q.addEventListener('input', function(){
+    var v = q.value.trim().toLowerCase().replace(/^#/, '');
+    document.querySelectorAll('tr.hit').forEach(function(r){ r.classList.remove('hit'); });
+    if (v.length < 2) { hits.innerHTML = ''; return; }
+    var found = ses.filter(function(s){ return s.dataset.search.indexOf(v) > -1; });
+    found.forEach(function(s){ s.querySelectorAll('tbody tr').forEach(function(r){ if (r.textContent.toLowerCase().indexOf(v) > -1) r.classList.add('hit'); }); });
+    hits.innerHTML = found.length ? 'Found in: ' + found.map(function(s){ return '<a href="#'+s.id+'">'+s.id+' · '+s.querySelector('h4').textContent+'</a>'; }).join('')
+      : 'No match found. Please check the Paper ID, or kindly write to us by email if your paper is missing.';
+  });
+})();
+</script>
+</body>
+</html>

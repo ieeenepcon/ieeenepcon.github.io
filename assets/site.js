@@ -20,6 +20,7 @@
     ['./', 'Home', 'home'],
     ['call-for-papers.html', 'Call for Papers', 'cfp'],
     ['important-dates.html', 'Dates', 'dates'],
+    ['schedule.html', 'Schedule (Draft)', 'schedule'],
     ['committee.html', 'Committee', 'committee'],
     ['speakers.html', 'Speakers', 'speakers'],
     ['registration.html', 'Registration', 'registration'],
@@ -78,6 +79,7 @@
         '<div><h4>Conference</h4><ul>' +
           '<li><a href="call-for-papers.html">Call for Papers</a></li>' +
           '<li><a href="important-dates.html">Important Dates</a></li>' +
+          '<li><a href="schedule.html">Draft Schedule</a></li>' +
           '<li><a href="committee.html">Committee</a></li>' +
           '<li><a href="registration.html">Registration</a></li>' +
           '<li><a href="ieee-policy.html">IEEE Policy</a></li>' +
