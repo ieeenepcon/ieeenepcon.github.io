@@ -204,12 +204,14 @@ footer p{margin:0 0 8px}
   .finder .tz{min-width:0}
 }
 @media (max-width:560px){.steps{grid-template-columns:1fr}.wrap{padding:0 16px}}
+/* content protection: no selection, copying or printing */
+body{-webkit-user-select:none;-ms-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,select,textarea{-webkit-user-select:text;-ms-user-select:text;user-select:text}
+img,svg{-webkit-user-drag:none;user-drag:none}
 @media print{
-  .bar,.finder,.steps,.join.off{display:none}
-  body{background:#fff;font-size:11.5px}
-  .mast{background:#fff;color:#000}.mast .sub,.facts,.kicker{color:#000}
-  .ses,.panel,.glance{break-inside:avoid;box-shadow:none}
-  .day{break-before:page}
+  body>*{display:none!important}
+  body{background:#fff!important}
+  body:after{content:"Printing of this page is not permitted. Kindly view the schedule online at ieeenepcon.github.io/schedule.html";display:block;padding:40px;font:16px/1.6 Georgia,serif;color:#000}
 }
 </style>
 </head>
@@ -921,6 +923,19 @@ footer p{margin:0 0 8px}
 </div></footer>
 
 <script>
+(function(){
+  // content protection: right-click, copy, cut, drag and print shortcuts are disabled
+  var editable = function(el){ return el && /^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName); };
+  document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+  ['copy','cut','dragstart','selectstart'].forEach(function(ev){
+    document.addEventListener(ev, function(e){ if (!editable(e.target)) e.preventDefault(); });
+  });
+  document.addEventListener('keydown', function(e){
+    var k = (e.key || '').toLowerCase(), mod = e.ctrlKey || e.metaKey;
+    if (mod && (k === 'p' || k === 's' || k === 'u' || ((k === 'c' || k === 'x' || k === 'a') && !editable(e.target)))) { e.preventDefault(); }
+  });
+  window.addEventListener('beforeprint', function(){ document.documentElement.setAttribute('data-noprint', '1'); });
+})();
 (function(){
   var BASE = 345; // NPT
   var tzSel = document.getElementById('tz');
