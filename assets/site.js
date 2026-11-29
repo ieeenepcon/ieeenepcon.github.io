@@ -20,7 +20,6 @@
     ['./', 'Home', 'home'],
     ['call-for-papers.html', 'Call for Papers', 'cfp'],
     ['important-dates.html', 'Dates', 'dates'],
-    ['schedule.html', 'Schedule (Draft)', 'schedule'],
     ['committee.html', 'Committee', 'committee'],
     ['speakers.html', 'Speakers', 'speakers'],
     ['registration.html', 'Registration', 'registration'],
@@ -57,7 +56,7 @@
       '<span class="cobrand" title="Technically co-sponsored by IEEE">' + ieeeLogo(false) + '</span>' +
       '<button class="nav-toggle" aria-label="Menu">☰</button>' +
       '<nav class="nav">' + navHtml +
-        '<a class="cta" href="' + SUBMIT + '" target="_blank" rel="noopener">Submit Paper</a>' +
+        '<a class="cta' + (active === 'schedule' ? ' active' : '') + '" href="schedule.html">Schedule</a>' +
       '</nav>' +
     '</div></header>';
 
